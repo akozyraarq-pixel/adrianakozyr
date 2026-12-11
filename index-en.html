@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adriana Kozyra | Painter and Writer of Emotions</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --text: #1f1c1a;
+      --muted: #6b625b;
+      --accent: #8c4a27;
+      --accent-dark: #633218;
+      --border: #e6dfd5;
+      --gold: #b8894a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    h1, h2, h3, h4, .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 600;
+    }
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 245, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand {
+      font-size: 1.55rem;
+      letter-spacing: 0.5px;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand span {
+      display: block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.2rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-left: 1.15rem;
+      letter-spacing: 0.4px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--accent); }
+    .lang-btn {
+      border: 1px solid var(--accent);
+      color: var(--accent) !important;
+      padding: 0.25rem 0.65rem;
+      border-radius: 3px;
+      font-weight: 600 !important;
+      font-size: 0.78rem !important;
+    }
+    .lang-btn:hover {
+      background: var(--accent);
+      color: #fff !important;
+    }
+    /* Hero */
+    .hero {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem 3.5rem;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; padding-top: 2.5rem; }
+    }
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--accent);
+      margin-bottom: 0.9rem;
+      font-weight: 600;
+    }
+    .hero h1 {
+      font-size: clamp(2.8rem, 5vw, 4.3rem);
+      line-height: 1.05;
+      margin-bottom: 0.5rem;
+    }
+    .hero-subtitle {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.6rem;
+      font-style: italic;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+    .hero p {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 520px;
+      margin-bottom: 2rem;
+    }
+    .btn-group { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 0.85rem 1.7rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-decoration: none;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: all 0.25s;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border: 1px solid var(--accent);
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--text);
+    }
+    .btn-outline:hover { background: var(--text); color: #fff; }
+    .hero-artwork {
+      background: var(--surface);
+      padding: 1.25rem;
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 45px rgba(31, 28, 26, 0.08);
+      text-align: center;
+    }
+    .hero-artwork img {
+      width: 100%;
+      max-height: 500px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+    .hero-caption {
+      margin-top: 0.9rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    /* Sections */
+    section {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 3rem;
+    }
+    .section-header h2 {
+      font-size: 2.5rem;
+      margin-bottom: 0.6rem;
+    }
+    .section-header h2 .subtitle-line {
+      display: block;
+      font-size: 1.45rem;
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+      margin-top: 0.2rem;
+    }
+    .section-header p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .section-header .lead-italic {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      font-style: italic;
+      color: var(--accent);
+      margin-top: 0.4rem;
+    }
+    /* About Me / Biography */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 3rem;
+      align-items: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 3rem;
+    }
+    @media (max-width: 820px) {
+      .about-grid { grid-template-columns: 1fr; padding: 1.8rem; }
+    }
+    .about-visual {
+      text-align: center;
+    }
+    .about-visual img {
+      width: 240px;
+      height: 240px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 50%;
+      border: 4px solid #f0e8dc;
+      box-shadow: 0 12px 28px rgba(31, 28, 26, 0.12);
+      display: block;
+      margin: 0 auto 1rem;
+      background: #efe9e0;
+    }
+    .about-photo-caption {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .about-photo-role {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+      margin-top: 0.2rem;
+    }
+    .about-text h3 {
+      font-size: 1.85rem;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+    .about-text h4 {
+      font-size: 1.45rem;
+      margin: 1.8rem 0 0.7rem;
+      color: var(--accent);
+    }
+    .about-text p {
+      font-size: 0.95rem;
+      color: #3a3430;
+      margin-bottom: 1rem;
+    }
+    /* Gallery Filters */
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.55rem 1.2rem;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      color: var(--muted);
+      transition: all 0.2s;
+      border-radius: 2px;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    /* Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 2.2rem;
+    }
+    .art-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .art-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 32px rgba(31, 28, 26, 0.08);
+    }
+    .art-card.triptych {
+      grid-column: span 2;
+    }
+    @media (max-width: 720px) {
+      .art-card.triptych { grid-column: span 1; }
+    }
+    .art-img-wrap {
+      background: #f2eee8;
+      height: 285px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: pointer;
+      position: relative;
+      padding: 0.5rem;
+    }
+    .art-card.triptych .art-img-wrap {
+      height: 310px;
+    }
+    .art-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform 0.35s;
+    }
+    .art-card:hover .art-img-wrap img {
+      transform: scale(1.03);
+    }
+    .art-num {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(31, 28, 26, 0.78);
+      color: #fff;
+      font-size: 0.72rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      letter-spacing: 0.5px;
+      z-index: 2;
+    }
+    .img-fallback-hint {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(140, 74, 39, 0.88);
+      color: #fff;
+      font-size: 0.68rem;
+      padding: 0.25rem 0.5rem;
+      border-radius: 3px;
+      display: none;
+    }
+    .art-body {
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .art-series-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--gold);
+      margin-bottom: 0.35rem;
+    }
+    .art-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+      color: var(--text);
+    }
+    .art-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 0.9rem;
+    }
+    .art-desc {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.02rem;
+      color: #38332f;
+      line-height: 1.5;
+      margin-bottom: 0.85rem;
+      font-style: italic;
+      border-left: 2px solid var(--gold);
+      padding-left: 0.75rem;
+    }
+    .art-song {
+      font-size: 0.78rem;
+      font-style: italic;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+    /* Pricing Breakdown (Original + Signed Prints A4, A3, 50x70 in USD) */
+    .art-pricing-panel {
+      background: #faf6f0;
+      border: 1px solid #eadfce;
+      border-radius: 6px;
+      padding: 0.75rem 0.85rem;
+      margin-bottom: 1rem;
+      font-size: 0.78rem;
+    }
+    .orig-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding-bottom: 0.45rem;
+      margin-bottom: 0.45rem;
+      border-bottom: 1px dashed #dfd2be;
+    }
+    .orig-label {
+      font-weight: 600;
+      color: var(--text);
+    }
+    .orig-price {
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 0.84rem;
+      text-align: right;
+      line-height: 1.35;
+    }
+    .orig-sub {
+      display: block;
+      font-size: 0.73rem;
+      color: #4f463e;
+      font-weight: 500;
+    }
+    .orig-unavail {
+      font-style: italic;
+      color: #8c7f70;
+      font-size: 0.74rem;
+    }
+    .prints-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+    .prints-chips {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.35rem;
+    }
+    .print-chip {
+      background: #ffffff;
+      border: 1px solid #e5dac9;
+      border-radius: 4px;
+      padding: 0.35rem 0.35rem;
+      text-align: center;
+      flex: 1;
+      line-height: 1.3;
+    }
+    .print-chip span {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--muted);
+    }
+    .print-chip strong {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text);
+      margin-top: 2px;
+    }
+    .art-footer-bar {
+      margin-top: auto;
+      display: flex;
+      gap: 0.6rem;
+    }
+    .btn-pill {
+      padding: 0.55rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      text-decoration: none;
+      border: 1px solid #d5cabd;
+      color: var(--accent-dark);
+      background: #fff;
+      transition: all 0.2s;
+      text-align: center;
+      flex: 1;
+      cursor: pointer;
+    }
+    .btn-pill:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn-pill.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn-pill.primary:hover {
+      background: var(--accent-dark);
+    }
+    /* Signed Prints Section */
+    .prints-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 3.5rem 2.5rem;
+    }
+    .prints-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+      margin-top: 2rem;
+    }
+    @media (max-width: 820px) {
+      .prints-grid { grid-template-columns: 1fr; }
+      .prints-section { padding: 2.2rem 1.4rem; }
+    }
+    .print-tier {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      border-radius: 4px;
+      transition: transform 0.25s, border-color 0.25s;
+    }
+    .print-tier:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+    .print-tier h3 {
+      font-size: 1.7rem;
+      margin-bottom: 0.35rem;
+      color: var(--text);
+    }
+    .print-size {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+      letter-spacing: 0.5px;
+    }
+    .print-price {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.8rem;
+      line-height: 1.25;
+    }
+    .print-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .rate-footnote {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 1.5rem;
+      font-style: italic;
+    }
+    /* Book */
+    .book-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 3rem;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    @media (max-width: 780px) {
+      .book-section { grid-template-columns: 1fr; padding: 1.8rem; text-align: center; }
+    }
+    .book-cover img {
+      width: 100%;
+      max-width: 260px;
+      margin: 0 auto;
+      display: block;
+      box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+      border: 1px solid var(--border);
+    }
+    .book-info h2 {
+      font-size: 2.3rem;
+      margin-bottom: 0.8rem;
+    }
+    .book-info p {
+      color: var(--muted);
+      margin-bottom: 1.2rem;
+      font-size: 0.96rem;
+    }
+    /* Contact */
+    .contact-box {
+      background: #241f1c;
+      color: #f7f4ef;
+      padding: 3.5rem 2rem;
+      text-align: center;
+      border-radius: 4px;
+    }
+    .contact-box h2 {
+      font-size: 2.4rem;
+      margin-bottom: 0.8rem;
+    }
+    .contact-box p {
+      color: #d6cec4;
+      max-width: 620px;
+      margin: 0 auto 2rem;
+      font-size: 0.96rem;
+    }
+    .contact-methods {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .btn-light {
+      background: #f7f4ef;
+      color: #1f1c1a;
+    }
+    .btn-light:hover {
+      background: var(--gold);
+      color: #fff;
+    }
+    footer {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+      border-top: 1px solid var(--border);
+    }
+    /* Lightbox Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 15, 13, 0.88);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .modal.open { display: flex; }
+    .modal-content {
+      background: var(--surface);
+      max-width: 920px;
+      width: 100%;
+      max-height: 92vh;
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      position: relative;
+    }
+    @media (max-width: 760px) {
+      .modal-content { grid-template-columns: 1fr; }
+    }
+    .modal-img {
+      background: #141210;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal-img img {
+      max-width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+    }
+    .modal-details {
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 16px;
+      font-size: 1.8rem;
+      background: none;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        Adriana Kozyra <span>| Painter and writer of emotions</span>
+      </a>
+      <nav>
+        <a href="#about">About Me</a>
+        <a href="#artworks">Artworks</a>
+        <a href="#prints">Signed Prints</a>
+        <a href="#book">Witch's Colors</a>
+        <a href="#contact">Contact</a>
+        <a href="index.html" class="lang-btn" title="Ver en Español">ES</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Universe</h1>
+      <div class="hero-subtitle">Color, music, and word</div>
+      <p>
+        A space where architecture, oil painting, music, and literature converge. Original works, hand-signed fine art prints, and the book <em>Witch's Colors (Colores de Bruja)</em>.
+      </p>
+      <div class="btn-group">
+        <a href="#artworks" class="btn btn-primary">Explore Art Gallery</a>
+        <a href="#book" class="btn btn-outline">Discover "Witch's Colors"</a>
+      </div>
+    </div>
+    <div class="hero-artwork">
+      <img data-base="4 -busqueda" alt="Search - Oil painting by Adriana Kozyra" />
+      <div class="hero-caption">
+        <strong>"Search"</strong> &mdash; Oil on canvas (50 x 70 cm / 19.7 x 27.6 in)
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME / BIOGRAPHY SECTION -->
+  <section id="about">
+    <div class="section-header">
+      <h2>About Me</h2>
+      <div class="lead-italic">From architectural structure to the emotional alchemy of color and word.</div>
+    </div>
+    <div class="about-grid">
+      <div class="about-visual">
+        <img id="bio-portrait" alt="Adriana Kozyra - Painter and writer of emotions" />
+        <div class="about-photo-caption">Adriana Kozyra</div>
+        <div class="about-photo-role">Architect &bull; Painter &bull; Writer</div>
+      </div>
+      <div class="about-text">
+        <h3>Architect, painter, and writer</h3>
+        <p>
+          Architect, graduated in 1987 from the Faculty of Architecture and Urbanism at the University of Buenos Aires (UBA). I am a Social Architect committed to grassroots housing; I was part of the Madre Tierra Civil Association, working alongside families in Cuartel V (Moreno), Morón Sur, and Ituzaingó —neighborhoods in the western suburbs of Buenos Aires— advocating for the right to land, housing, and an adequate habitat.
+        </p>
+        <p>
+          In 2007, I became a <strong><em>"Painter and writer of emotions"</em></strong>, a path I continue to walk today.
+        </p>
+
+        <h4>Expressing myself through painting and words</h4>
+        <p>
+          I want to share my own experience of expressing through painting what my words alone could not say. Music acts as a mantra that connects me with my essence, with the deepest part of myself—that place my rational mind does not allow to surface. That is why I free it from ties, rules, and structures: it must be free, and to keep it free, I must never condition my expression.
+        </p>
+        <p>
+          Music begins to beat in unison first with my heart, then with every fiber of my body until it reaches my soul; there, it longs to burst forth. The louder I listen, the more it envelops me, creating an intimate universe inhabited solely by myself and my expression.
+        </p>
+        <p>
+          When I am connected to my inner fibers, the lines I trace on a sheet of paper—which at first look like scribbles—take on meaning: as I pause and observe them, a new figure emerges that has been waiting there for a long time. Then the colors accompanying that moment burst onto the canvas, each emotion generating distinct shades. I transformed my paintings into words that whispered in my ear what they meant to me, leading me to write <strong>Witch's Colors (Colores de Bruja)</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTWORKS GALLERY -->
+  <section id="artworks">
+    <div class="section-header">
+      <h2>Art Gallery</h2>
+      <p>Explore my original oil painting series, including pricing details for original canvases and each hand-signed fine art print format.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button type="button" class="filter-btn active" onclick="filtrarObras('todas', this)">All Artworks (22)</button>
+      <button type="button" class="filter-btn" onclick="filtrarObras('serie1', this)">Art – Music – Life</button>
+      <button type="button" class="filter-btn" onclick="filtrarObras('serie2', this)">Lights and Shadows</button>
+      <button type="button" class="filter-btn" onclick="filtrarObras('donacion', this)">Donated Works</button>
+    </div>
+
+    <div class="gallery-grid" id="gallery-grid"></div>
+  </section>
+
+  <!-- SIGNED PRINTS SECTION -->
+  <section id="prints">
+    <div class="prints-section">
+      <div class="section-header" style="margin-bottom: 1.5rem;">
+        <h2>
+          Signed Prints
+          <span class="subtitle-line">(Fine Art Prints)</span>
+        </h2>
+        <p>All of my works —including Donated Works whose originals are no longer available— can be acquired as high-quality, hand-signed fine art reproductions.</p>
+      </div>
+      <div class="prints-grid">
+        <div class="print-tier">
+          <h3>A4 Format</h3>
+          <div class="print-size">21 x 29.7 cm (8.3 x 11.7 in)</div>
+          <div class="print-price">USD 25</div>
+          <p class="print-note">Ideal for desks and intimate gifts</p>
+        </div>
+        <div class="print-tier">
+          <h3>A3 Format</h3>
+          <div class="print-size">29.7 x 42 cm (11.7 x 16.5 in)</div>
+          <div class="print-price">USD 45</div>
+          <p class="print-note">Perfect balance for framing</p>
+        </div>
+        <div class="print-tier">
+          <h3>Large Format</h3>
+          <div class="print-size">50 x 70 cm (19.7 x 27.6 in)</div>
+          <div class="print-price">USD 85</div>
+          <p class="print-note">Original scale of my main oil paintings</p>
+        </div>
+      </div>
+      <div class="rate-footnote">International shipping available upon request.</div>
+    </div>
+  </section>
+
+  <!-- BOOK WITCH'S COLORS -->
+  <section id="book">
+    <div class="book-section">
+      <div class="book-cover">
+        <img class="book-cover-img" alt="Witch's Colors Book Cover" />
+      </div>
+      <div class="book-info">
+        <span class="hero-tag">Upcoming Editorial Release</span>
+        <h2>Witch's Colors <span style="font-size:1.35rem; font-style:italic; color:var(--muted); font-weight:400;">(Colores de Bruja)</span></h2>
+        <p>
+          A book where each painting dialogues with its inspiring song and aphorisms. An emotional map of resilience, inner search, and the alchemy of transforming pain into light.
+        </p>
+        <p>
+          Currently in the final stages of editing. You can sign up to receive launch updates or reserve your signed copy.
+        </p>
+        <a href="mailto:akozyra.arq@gmail.com?subject=Book%20Reservation%20-%20Witch's%20Colors&body=Hello%20Adriana%2C%20I%20would%20like%20to%20reserve%20a%20signed%20copy%20of%20Witch's%20Colors." class="btn btn-primary">Reserve / Inquire via Email</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="contact-box">
+      <h2>Let's Connect</h2>
+      <p>
+        Inquiries regarding original oil paintings, hand-signed prints, exhibitions, or copies of <em>Witch's Colors</em>.
+      </p>
+      <div class="contact-methods">
+        <a href="https://instagram.com/adriana_kozyra" target="_blank" rel="noopener" class="btn btn-light">Instagram @adriana_kozyra</a>
+        <a id="btn-email" href="mailto:akozyra.arq@gmail.com?subject=Artwork%20Inquiry%20-%20Adriana%20Kozyra" class="btn btn-outline" style="border-color:#f7f4ef; color:#f7f4ef;">akozyra.arq@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Adriana Kozyra &mdash; All rights reserved.</p>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="modal" id="artModal" onclick="cerrarModal(event)">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="cerrarModal()">&times;</button>
+      <div class="modal-img">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-details">
+        <span class="hero-tag" id="modalSeries"></span>
+        <h3 id="modalTitle" style="font-size: 1.9rem; margin-bottom: 0.3rem;"></h3>
+        <div id="modalTechnique" style="font-size: 0.85rem; color: var(--muted); margin-bottom: 1rem;"></div>
+        <p id="modalDescription" style="font-family: Georgia, serif; font-style: italic; font-size: 1.05rem; margin-bottom: 0.85rem; color: #38332f;"></p>
+        <div id="modalSong" style="font-size: 0.82rem; font-style: italic; color: var(--accent); margin-bottom: 1.1rem; font-weight: 500;"></div>
+        <div id="modalPrices"></div>
+        <a id="modalConsultBtn" href="#" class="btn btn-primary" style="text-align: center;">Inquire about this artwork</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const obras = [
+      // Series 1: Art – Music – Life
+      {
+        id: 1,
+        title: "Silence and Pain",
+        file: "1 -silencio y dolor",
+        category: "serie1",
+        series: "ART – MUSIC – LIFE",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "The contained cry breaking through deep reds and shadows, transforming wounds into vital expression.",
+        song: "♪ Reaching Horizons — Angra",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 2,
+        title: "Mother",
+        file: "2 -madre",
+        category: "serie1",
+        series: "ART – MUSIC – LIFE",
+        tech: "Oil on canvas &bull; 50 x 70 cm &bull; 2008",
+        desc: "When I listen to music, my soul vibrates, bursts forth, and my hands begin to create.",
+        song: "♪ Tallulah — Sonata Arctica",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 3,
+        title: "Birth",
+        file: "3 -nacimiento",
+        category: "serie1",
+        series: "ART – MUSIC – LIFE",
+        tech: "Oil on canvas &bull; 50 x 70 cm &bull; 2012",
+        desc: "Every beginning holds the seed of a new light.",
+        song: "♪ Awakening of the Being",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 4,
+        title: "Search",
+        file: "4 -busqueda",
+        category: "serie1",
+        series: "ART – MUSIC – LIFE",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "Walking toward the essential amid warm lights and mysteries, guided by intuition and inner music.",
+        song: "♪ My Immortal — Evanescence",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 5,
+        title: "Eclipse",
+        file: "5 -eclipse",
+        category: "serie1",
+        series: "ART – MUSIC – LIFE",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "The encounter between light and shadow: a threshold of stillness where what is hidden reveals its meaning.",
+        song: "♪ Total Eclipse of the Heart — Bonnie Tyler",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 6,
+        title: "Balance",
+        file: "6 -equilibrio",
+        category: "serie1",
+        series: "ART – MUSIC – LIFE",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "The subtle harmony between strength and calm, when emotions find their center.",
+        song: "♪ Gymnopédie No. 1 — Erik Satie",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 7,
+        title: "Silence and Life",
+        file: "7 -silencio y vida",
+        category: "serie1",
+        series: "ART – MUSIC – LIFE",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "Where stillness ceases to be absence and becomes heartbeat, expansion, and full presence.",
+        song: "♪ The Sound of Silence in the Soul",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 8,
+        title: "Rebirth",
+        file: "8 -renacer",
+        category: "serie1",
+        series: "ART – MUSIC – LIFE",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "Rising again from one's own ashes with new wings, lightness, and clarity of soul.",
+        song: "♪ Mil veces lloro — Marilina Ross",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+
+      // Series 2: Lights and Shadows
+      {
+        id: 9,
+        title: "Look at Me",
+        file: "9 -Mirame",
+        category: "serie2",
+        series: "LIGHTS AND SHADOWS",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "An unveiled gaze that speaks from the depths and asks to be recognized without masks.",
+        song: "♪ The Sound of Silence — Simon & Garfunkel",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 10,
+        title: "Trapped",
+        file: "10 -Atrapada",
+        category: "serie2",
+        series: "LIGHTS AND SHADOWS",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "Inner labyrinths and oppressive structures right before the decisive leap toward freedom.",
+        song: "♪ Breaking Free",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 11,
+        title: "Lost",
+        file: "11 -Perdida",
+        category: "serie2",
+        series: "LIGHTS AND SHADOWS",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "The necessary wandering through the dark night of the soul, prelude to rediscovering one's own truth.",
+        song: "♪ Demons — Dan Reynolds",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 12,
+        title: "Individuation",
+        file: "12 -individuacion",
+        category: "serie2",
+        series: "LIGHTS AND SHADOWS",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "Integrating every fragment of light and shadow to inhabit one's own identity with authenticity.",
+        song: "♪ Somos uno — Axel & Abel Pintos",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 13,
+        title: "Finding Myself",
+        file: "13 -encontrarme",
+        extraFiles: [
+          "13 -encontrarme",
+          "13 -encontarme",
+          "13 -Encontrarme",
+          "13 -Encontarme",
+          "13-encontrarme",
+          "13-encontarme"
+        ],
+        category: "serie2",
+        series: "LIGHTS AND SHADOWS",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "The intimate reunion with oneself beneath the symbolic shelter of nature and silence.",
+        song: "♪ Se puede — Marilina Ross",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 14,
+        title: "Being",
+        file: "14 -Ser",
+        category: "serie2",
+        series: "LIGHTS AND SHADOWS",
+        tech: "Oil on canvas &bull; 50 x 70 cm",
+        desc: "The luminous synthesis of the journey walked: simply being, at peace with one's own essence.",
+        song: "♪ Solo el amor — José Martí",
+        originalAvailable: true,
+        priceOriginalInt: "USD 370",
+        priceOriginalLocal: "Argentina: USD 220",
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+
+      // Series 3: Donated Works (Originals not available; signed prints only)
+      {
+        id: 15,
+        title: "Giving Oneself",
+        file: "15 -DARSE",
+        extraFiles: ["15 -DARSE", "15 -Darse", "15 -darse"],
+        category: "donacion",
+        series: "DONATED WORKS",
+        tech: "Donated artwork &bull; Signed print only",
+        desc: "Giving one's heart unreservedly, transforming art into a gesture of shared love.",
+        song: "♪ Song of Surrender",
+        originalAvailable: false,
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 16,
+        title: "Fullness",
+        file: "16 -Plenitud",
+        category: "donacion",
+        series: "DONATED WORKS",
+        tech: "Donated artwork &bull; Signed print only",
+        desc: "The expansion of the spirit when color becomes celebration, gratitude, and an open horizon.",
+        song: "♪ Miedo a la alegría — Marilina Ross",
+        originalAvailable: false,
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 17,
+        title: "Free",
+        file: "17 -LIBRE",
+        category: "donacion",
+        series: "DONATED WORKS",
+        tech: "Donated artwork &bull; Signed print only",
+        desc: "Releasing the ties of the past and taking flight toward a space of peace and lightness.",
+        song: "♪ Untethered Flight",
+        originalAvailable: false,
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 18,
+        title: "You Are Not Alone",
+        file: "18 -sOLA NO ESTAS",
+        extraFiles: ["18 -sOLA NO ESTAS", "18 -SOLA NO ESTAS", "18 -Sola no estas"],
+        category: "donacion",
+        series: "DONATED WORKS",
+        tech: "Lines and color on paper &bull; A4 &bull; 2008",
+        desc: "Like a free bird in free flight; that is how I wish you to be.",
+        song: "♪ Danza — Marilina Ross & Ivano Fossati",
+        originalAvailable: false,
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 19,
+        title: "Lullaby (Nana)",
+        file: "19 -nana",
+        category: "donacion",
+        series: "DONATED WORKS",
+        tech: "Donated artwork &bull; Signed print only",
+        desc: "A lullaby turned into color: tenderness, warmth, and a gentle melody cradling the soul.",
+        song: "♪ Nana — WarCry",
+        originalAvailable: false,
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 20,
+        title: "Water and Fire (Triptych)",
+        file: "20 -Agua y Fuego -triptico",
+        extraFiles: [
+          "20 -Agua y Fuego -triptico",
+          "20 -Agua y Fuego-triptico",
+          "20 - Agua y Fuego -triptico",
+          "20 -Agua y Fuego - triptico",
+          "20 -Agua y fuego -triptico",
+          "20 -AGUA Y FUEGO -triptico",
+          "20 -AGUA Y FUEGO -TRIPTICO",
+          "20 -Agua y Fuego triptico",
+          "20 -Agua y Fuego"
+        ],
+        isTriptych: true,
+        category: "donacion",
+        series: "DONATED WORKS",
+        tech: "Donated triptych &bull; Signed print only",
+        desc: "The primordial dance between the fluidity of water and the transformative passion of fire.",
+        song: "♪ Lago en el cielo — Gustavo Cerati",
+        originalAvailable: false,
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 21,
+        title: "Fusion (Triptych)",
+        file: "21 -FUSION -triptico",
+        extraFiles: [
+          "21 -FUSION -triptico",
+          "21 -FUSION-triptico",
+          "21 - FUSION -triptico",
+          "21 -FUSION - triptico",
+          "21 -Fusion -triptico",
+          "21 -FUSION -TRIPTICO",
+          "21 -FUSION triptico",
+          "21 -FUSION"
+        ],
+        isTriptych: true,
+        category: "donacion",
+        series: "DONATED WORKS",
+        tech: "Donated triptych &bull; Signed print only",
+        desc: "Two energies meeting, dialoguing, and merging into a new harmonic unity.",
+        song: "♪ Nada es normal — Victor & Leo",
+        originalAvailable: false,
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      },
+      {
+        id: 22,
+        title: "Life (Triptych)",
+        file: "22 - VIDA -triptico",
+        extraFiles: [
+          "22 - VIDA -triptico",
+          "22 -VIDA -triptico",
+          "22 - VIDA-triptico",
+          "22 - VIDA - triptico",
+          "22 -Vida -triptico",
+          "22 - VIDA -TRIPTICO",
+          "22 -VIDA -TRIPTICO",
+          "22 - VIDA triptico",
+          "22 -VIDA triptico",
+          "22 - VIDA",
+          "22 -VIDA"
+        ],
+        isTriptych: true,
+        category: "donacion",
+        series: "DONATED WORKS",
+        tech: "Donated triptych &bull; Signed print only",
+        desc: "A visual hymn to existence in its fullest breadth: color, movement, and transcendence.",
+        song: "♪ Alpha & Omega — Stratovarius",
+        originalAvailable: false,
+        printsUsd: { a4: 25, a3: 45, large: 85 }
+      }
+    ];
+
+    const resolvedSrcMap = {};
+
+    function cargarImagenConFallback(imgEl, baseName, extraBases = [], obraId = null) {
+      const bases = Array.from(new Set([baseName, ...extraBases]));
+      const exts = ["jpg", "JPG", "jpeg", "JPEG", "png", "PNG", "webp", "WEBP", "bmp", "BMP"];
+      const folders = ["imagenes/", ""];
+      const candidates = [];
+
+      bases.forEach(b => {
+        if (/\.(jpg|jpeg|png|webp|bmp)$/i.test(b)) {
+          candidates.push(b);
+          if (!b.startsWith("imagenes/")) candidates.push("imagenes/" + b);
+        } else {
+          folders.forEach(folder => {
+            exts.forEach(ext => {
+              candidates.push(`${folder}${b}.${ext}`);
+            });
+          });
+        }
+      });
+
+      let idx = 0;
+      function tryNext() {
+        if (idx >= candidates.length) {
+          const hint = imgEl.parentElement && imgEl.parentElement.querySelector(".img-fallback-hint");
+          if (hint) {
+            hint.textContent = `Expected file: imagenes/${baseName}.jpg`;
+            hint.style.display = "block";
+          }
+          return;
+        }
+        const nextSrc = candidates[idx++];
+        imgEl.src = nextSrc;
+        if (obraId !== null) resolvedSrcMap[obraId] = nextSrc;
+      }
+
+      imgEl.onload = () => {
+        if (obraId !== null) resolvedSrcMap[obraId] = imgEl.src;
+        const hint = imgEl.parentElement && imgEl.parentElement.querySelector(".img-fallback-hint");
+        if (hint) hint.style.display = "none";
+      };
+      imgEl.onerror = tryNext;
+      tryNext();
+    }
+
+    function renderPricingPanel(obra) {
+      const origHtml = obra.originalAvailable
+        ? `<div class="orig-row">
+             <span class="orig-label">Original Oil:</span>
+             <span class="orig-price">
+               ${obra.priceOriginalInt}
+               <span class="orig-sub">${obra.priceOriginalLocal}</span>
+             </span>
+           </div>`
+        : `<div class="orig-row"><span class="orig-label">Original Oil:</span><span class="orig-unavail">Not available (Donated)</span></div>`;
+
+      return `
+        <div class="art-pricing-panel">
+          ${origHtml}
+          <div class="prints-label">Signed Fine Art Prints:</div>
+          <div class="prints-chips">
+            <div class="print-chip">
+              <span>A4</span>
+              <strong>USD ${obra.printsUsd.a4}</strong>
+            </div>
+            <div class="print-chip">
+              <span>A3</span>
+              <strong>USD ${obra.printsUsd.a3}</strong>
+            </div>
+            <div class="print-chip">
+              <span>50×70 cm</span>
+              <strong>USD ${obra.printsUsd.large}</strong>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function crearTarjeta(obra) {
+      const card = document.createElement("article");
+      card.className = obra.isTriptych ? "art-card triptych" : "art-card";
+      card.dataset.category = obra.category;
+
+      const imgWrap = document.createElement("div");
+      imgWrap.className = "art-img-wrap";
+      imgWrap.onclick = () => abrirModal(obra);
+
+      const numBadge = document.createElement("span");
+      numBadge.className = "art-num";
+      numBadge.textContent = `No. ${obra.id}`;
+
+      const hint = document.createElement("span");
+      hint.className = "img-fallback-hint";
+
+      const img = document.createElement("img");
+      img.alt = obra.title;
+      img.loading = "lazy";
+      cargarImagenConFallback(img, obra.file, obra.extraFiles || [], obra.id);
+
+      imgWrap.appendChild(numBadge);
+      imgWrap.appendChild(img);
+      imgWrap.appendChild(hint);
+
+      const body = document.createElement("div");
+      body.className = "art-body";
+
+      const actionLabel = obra.originalAvailable ? "Inquire" : "Order Print";
+      const mailSubject = obra.originalAvailable
+        ? `Artwork Inquiry: ${obra.title} (No. ${obra.id})`
+        : `Signed Print Order: ${obra.title} (No. ${obra.id})`;
+      const mailUrl = `mailto:akozyra.arq@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(`Hello Adriana, I would like to inquire about "${obra.title}" (No. ${obra.id}).`)}`;
+
+      body.innerHTML = `
+        <div class="art-series-label">${obra.series}</div>
+        <h4 class="art-title">${obra.title}</h4>
+        <div class="art-meta">${obra.tech}</div>
+        <blockquote class="art-desc">"${obra.desc}"</blockquote>
+        <div class="art-song">${obra.song}</div>
+        ${renderPricingPanel(obra)}
+        <div class="art-footer-bar">
+          <button type="button" class="btn-pill" onclick="abrirModalById(${obra.id})">View details</button>
+          <a href="${mailUrl}" class="btn-pill primary">${actionLabel}</a>
+        </div>
+      `;
+
+      card.appendChild(imgWrap);
+      card.appendChild(body);
+      return card;
+    }
+
+    const galleryGrid = document.getElementById("gallery-grid");
+    obras.forEach(obra => {
+      galleryGrid.appendChild(crearTarjeta(obra));
+    });
+
+    function filtrarObras(cat, btnEl) {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+
+      document.querySelectorAll(".art-card").forEach(card => {
+        if (cat === "todas" || card.dataset.category === cat) {
+          card.style.display = "flex";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+
+    const heroImg = document.querySelector(".hero-artwork img");
+    if (heroImg) cargarImagenConFallback(heroImg, "4 -busqueda");
+
+    const bioImg = document.getElementById("bio-portrait");
+    if (bioImg) {
+      cargarImagenConFallback(bioImg, "adriana-bio", [
+        "adriana-bio",
+        "adriana",
+        "foto-adriana"
+      ]);
+    }
+
+    document.querySelectorAll(".book-cover-img").forEach(coverImg => {
+      cargarImagenConFallback(coverImg, "portada-libro", [
+        "portada-libro.jpg.jpg",
+        "portada-libro.jpg.png",
+        "portada-libro"
+      ]);
+    });
+
+    function abrirModalById(id) {
+      const obra = obras.find(o => o.id === id);
+      if (obra) abrirModal(obra);
+    }
+
+    function abrirModal(obra) {
+      document.getElementById("modalImg").src = resolvedSrcMap[obra.id] || `imagenes/${obra.file}.jpg`;
+      document.getElementById("modalSeries").textContent = obra.series;
+      document.getElementById("modalTitle").textContent = `${obra.id}. ${obra.title}`;
+      document.getElementById("modalTechnique").innerHTML = obra.tech;
+      document.getElementById("modalDescription").textContent = `"${obra.desc}"`;
+      document.getElementById("modalSong").textContent = obra.song;
+
+      document.getElementById("modalPrices").outerHTML = renderPricingPanel(obra).replace(
+        'class="art-pricing-panel"',
+        'id="modalPrices" class="art-pricing-panel" style="margin-bottom:1.3rem;"'
+      );
+
+      const mailSubject = obra.originalAvailable
+        ? `Artwork Inquiry: ${obra.title} (No. ${obra.id})`
+        : `Signed Print Order: ${obra.title} (No. ${obra.id})`;
+      document.getElementById("modalConsultBtn").href = `mailto:akozyra.arq@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(`Hello Adriana, I would like to inquire about "${obra.title}" (No. ${obra.id}).`)}`;
+      document.getElementById("artModal").classList.add("open");
+    }
+
+    function cerrarModal(e) {
+      if (!e || e.target.id === "artModal") {
+        document.getElementById("artModal").classList.remove("open");
+      }
+    }
+  </script>
+</body>
+</html>
