@@ -896,6 +896,7 @@
     // CONFIGURACIÓN DE COTIZACIÓN ARS (Cambia este valor para actualizar todo)
     // =========================================================================
     const COTIZACION_ARS = 1670;
+    const resolvedSrcMap = {};
 
     function aPesos(usd) {
       return "ARS $" + (usd * COTIZACION_ARS).toLocaleString("es-AR");
@@ -1250,24 +1251,23 @@
         category: "donacion",
         series: "DONACIÓN",
         tech: "Tríptico donado &bull; Solo lámina firmada",
-        desc: "Canto visual a la existencia en toda su amplitud: color, movimiento y trascendencia.",
-        song: "♪ Alpha & Omega — Stratovarius",
+        desc: "El pulso constante de la existencia que florece, se expande y celebra el milagro de estar vivos.",
+        song: "♪ Canto a la vida",
         originalAvailable: false,
         printsUsd: { a4: 25, a3: 45, large: 85 }
       }
     ];
 
-    const resolvedSrcMap = {};
-
     function cargarImagenConFallback(imgEl, baseName, extraBases = [], obraId = null) {
       const bases = Array.from(new Set([baseName, ...extraBases]));
       const exts = ["jpg", "JPG", "jpeg", "JPEG", "png", "PNG", "webp", "WEBP", "bmp", "BMP"];
-      const folders = ["imagenes/", ""];
+      const folders = ["imágenes/", "imagenes/", ""];
       const candidates = [];
 
       bases.forEach(b => {
         if (/\.(jpg|jpeg|png|webp|bmp)$/i.test(b)) {
           candidates.push(b);
+          if (!b.startsWith("imágenes/")) candidates.push("imágenes/" + b);
           if (!b.startsWith("imagenes/")) candidates.push("imagenes/" + b);
         } else {
           folders.forEach(folder => {
@@ -1283,7 +1283,7 @@
         if (idx >= candidates.length) {
           const hint = imgEl.parentElement && imgEl.parentElement.querySelector(".img-fallback-hint");
           if (hint) {
-            hint.textContent = `Archivo esperado: imagenes/${baseName}.jpg`;
+            hint.textContent = `Archivo esperado: imágenes/${baseName}.jpg`;
             hint.style.display = "block";
           }
           return;
@@ -1413,6 +1413,7 @@
 
     const bioImg = document.getElementById("bio-portrait");
     if (bioImg) {
+      bioImg.loading = "lazy";
       cargarImagenConFallback(bioImg, "adriana-bio", [
         "adriana-bio",
         "adriana",
@@ -1421,6 +1422,7 @@
     }
 
     document.querySelectorAll(".book-cover-img").forEach(coverImg => {
+      coverImg.loading = "lazy";
       cargarImagenConFallback(coverImg, "portada-libro", [
         "portada-libro.jpg.jpg",
         "portada-libro.jpg.png",
@@ -1434,7 +1436,7 @@
     }
 
     function abrirModal(obra) {
-      document.getElementById("modalImg").src = resolvedSrcMap[obra.id] || `imagenes/${obra.file}.jpg`;
+      document.getElementById("modalImg").src = resolvedSrcMap[obra.id] || `imágenes/${obra.file}.jpg`;
       document.getElementById("modalSeries").textContent = obra.series;
       document.getElementById("modalTitle").textContent = `${obra.id}. ${obra.title}`;
       document.getElementById("modalTechnique").innerHTML = obra.tech;

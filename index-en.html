@@ -401,7 +401,7 @@
       margin-bottom: 1rem;
       font-weight: 500;
     }
-    /* Pricing Breakdown (Original + Signed Prints A4, A3, 50x70 in USD) */
+    /* Pricing breakdown (Original + Prints A4, A3, 50x70 in USD and ARS) */
     .art-pricing-panel {
       background: #faf6f0;
       border: 1px solid #eadfce;
@@ -429,11 +429,11 @@
       text-align: right;
       line-height: 1.35;
     }
-    .orig-sub {
+    .orig-ars {
       display: block;
-      font-size: 0.73rem;
+      font-size: 0.75rem;
       color: #4f463e;
-      font-weight: 500;
+      font-weight: 600;
     }
     .orig-unavail {
       font-style: italic;
@@ -469,9 +469,15 @@
     }
     .print-chip strong {
       display: block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--text);
-      margin-top: 2px;
+    }
+    .print-chip .chip-ars {
+      display: block;
+      font-size: 0.65rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 1px;
     }
     .art-footer-bar {
       margin-top: auto;
@@ -546,11 +552,19 @@
     }
     .print-price {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 2.1rem;
+      font-size: 2rem;
       font-weight: 700;
       color: var(--accent);
       margin-bottom: 0.8rem;
       line-height: 1.25;
+    }
+    .print-price-ars {
+      display: block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #4f463e;
+      margin-top: 0.25rem;
     }
     .print-note {
       font-size: 0.85rem;
@@ -632,7 +646,7 @@
       font-size: 0.82rem;
       border-top: 1px solid var(--border);
     }
-    /* Lightbox Modal */
+    /* Modal Lightbox */
     .modal {
       display: none;
       position: fixed;
@@ -698,7 +712,7 @@
         <a href="#about">About Me</a>
         <a href="#artworks">Artworks</a>
         <a href="#prints">Signed Prints</a>
-        <a href="#book">Witch's Colors</a>
+        <a href="#book">Colores de Bruja</a>
         <a href="#contact">Contact</a>
         <a href="index.html" class="lang-btn" title="Ver en Español">ES</a>
       </nav>
@@ -710,17 +724,17 @@
       <h1>Universe</h1>
       <div class="hero-subtitle">Color, music, and word</div>
       <p>
-        A space where architecture, oil painting, music, and literature converge. Original works, hand-signed fine art prints, and the book <em>Witch's Colors (Colores de Bruja)</em>.
+        A space where architecture, oil painting, music, and literature converge. Original works, signed fine art prints, and the book <em>Colores de Bruja</em> (<em>Witch's Colors</em>).
       </p>
       <div class="btn-group">
         <a href="#artworks" class="btn btn-primary">Explore Art Gallery</a>
-        <a href="#book" class="btn btn-outline">Discover "Witch's Colors"</a>
+        <a href="#book" class="btn btn-outline">Discover "Colores de Bruja"</a>
       </div>
     </div>
     <div class="hero-artwork">
-      <img data-base="4 -busqueda" alt="Search - Oil painting by Adriana Kozyra" />
+      <img data-base="4 -busqueda" alt="Search (Búsqueda) - Oil painting by Adriana Kozyra" />
       <div class="hero-caption">
-        <strong>"Search"</strong> &mdash; Oil on canvas (50 x 70 cm / 19.7 x 27.6 in)
+        <strong>"Search" (Búsqueda)</strong> &mdash; Oil on canvas (50 x 70 cm)
       </div>
     </div>
   </section>
@@ -740,21 +754,21 @@
       <div class="about-text">
         <h3>Architect, painter, and writer</h3>
         <p>
-          Architect, graduated in 1987 from the Faculty of Architecture and Urbanism at the University of Buenos Aires (UBA). I am a Social Architect committed to grassroots housing; I was part of the Madre Tierra Civil Association, working alongside families in Cuartel V (Moreno), Morón Sur, and Ituzaingó —neighborhoods in the western suburbs of Buenos Aires— advocating for the right to land, housing, and an adequate habitat.
+          Architect, graduated in 1987 from the Faculty of Architecture and Urbanism at the University of Buenos Aires (UBA). I am a Social Architect of the Grassroots Movement; I was part of the Civil Association Madre Tierra, supporting families in Cuartel V (Moreno), Morón Sur, and Ituzaingó —neighborhoods in the western suburbs of Buenos Aires— in their right to land, housing, and an adequate habitat.
         </p>
         <p>
-          In 2007, I became a <strong><em>"Painter and writer of emotions"</em></strong>, a path I continue to walk today.
+          In 2007 I became a <strong><em>"Painter and writer of emotions"</em></strong> and have remained so ever since.
         </p>
 
         <h4>Expressing myself through painting and words</h4>
         <p>
-          I want to share my own experience of expressing through painting what my words alone could not say. Music acts as a mantra that connects me with my essence, with the deepest part of myself—that place my rational mind does not allow to surface. That is why I free it from ties, rules, and structures: it must be free, and to keep it free, I must never condition my expression.
+          I want to share my own experience of expressing through painting what my words could not convey. Music acts like a mantra that connects me with my essence, with the deepest part of myself—that part my rationality does not allow to surface. That is why I free it from ties, rules, and structures: it has to be free, and to be free I must not condition my expression.
         </p>
         <p>
-          Music begins to beat in unison first with my heart, then with every fiber of my body until it reaches my soul; there, it longs to burst forth. The louder I listen, the more it envelops me, creating an intimate universe inhabited solely by myself and my expression.
+          The music begins to beat in unison first with my heart, then with every fiber of my body until it reaches my soul; there, it longs to burst forth. The louder I listen to it, the more it envelops me, creating a universe of my own where only I and my expression exist.
         </p>
         <p>
-          When I am connected to my inner fibers, the lines I trace on a sheet of paper—which at first look like scribbles—take on meaning: as I pause and observe them, a new figure emerges that has been waiting there for a long time. Then the colors accompanying that moment burst onto the canvas, each emotion generating distinct shades. I transformed my paintings into words that whispered in my ear what they meant to me, leading me to write <strong>Witch's Colors (Colores de Bruja)</strong>.
+          When I am connected with my inner fibers, the lines I trace on a sheet of paper—which look like scribbles—take on meaning: as I pause and observe them, a new figure is born that had been waiting there for a long time. Then the colors accompanying me in that moment burst onto the canvas; each feeling generates different nuances. I transformed my paintings into words that whispered in my ear what they meant to me, leading me to write <strong>Colores de Bruja</strong>.
         </p>
       </div>
     </div>
@@ -764,7 +778,7 @@
   <section id="artworks">
     <div class="section-header">
       <h2>Art Gallery</h2>
-      <p>Explore my original oil painting series, including pricing details for original canvases and each hand-signed fine art print format.</p>
+      <p>Explore my original oil painting series, complete with USD and ARS values for each original piece and signed print format.</p>
     </div>
 
     <div class="filter-bar">
@@ -783,50 +797,59 @@
       <div class="section-header" style="margin-bottom: 1.5rem;">
         <h2>
           Signed Prints
-          <span class="subtitle-line">(Fine Art Prints)</span>
+          <span class="subtitle-line">(Fine Art Reproductions)</span>
         </h2>
-        <p>All of my works —including Donated Works whose originals are no longer available— can be acquired as high-quality, hand-signed fine art reproductions.</p>
+        <p>All of my works—including Donated Works whose originals are unavailable—can be acquired as high-quality, hand-signed fine art reproductions.</p>
       </div>
       <div class="prints-grid">
         <div class="print-tier">
           <h3>A4 Format</h3>
-          <div class="print-size">21 x 29.7 cm (8.3 x 11.7 in)</div>
-          <div class="print-price">USD 25</div>
+          <div class="print-size">21 x 29.7 cm</div>
+          <div class="print-price">
+            USD 25
+            <span class="print-price-ars" id="tier-ars-a4">ARS $41.750</span>
+          </div>
           <p class="print-note">Ideal for desks and intimate gifts</p>
         </div>
         <div class="print-tier">
           <h3>A3 Format</h3>
-          <div class="print-size">29.7 x 42 cm (11.7 x 16.5 in)</div>
-          <div class="print-price">USD 45</div>
+          <div class="print-size">29.7 x 42 cm</div>
+          <div class="print-price">
+            USD 45
+            <span class="print-price-ars" id="tier-ars-a3">ARS $75.150</span>
+          </div>
           <p class="print-note">Perfect balance for framing</p>
         </div>
         <div class="print-tier">
           <h3>Large Format</h3>
-          <div class="print-size">50 x 70 cm (19.7 x 27.6 in)</div>
-          <div class="print-price">USD 85</div>
-          <p class="print-note">Original scale of my main oil paintings</p>
+          <div class="print-size">50 x 70 cm</div>
+          <div class="print-price">
+            USD 85
+            <span class="print-price-ars" id="tier-ars-large">ARS $141.950</span>
+          </div>
+          <p class="print-note">Actual size of my main oil paintings</p>
         </div>
       </div>
-      <div class="rate-footnote">International shipping available upon request.</div>
+      <div class="rate-footnote" id="rate-note">Values in Argentine Pesos (ARS) calculated at reference exchange rate.</div>
     </div>
   </section>
 
-  <!-- BOOK WITCH'S COLORS -->
+  <!-- BOOK SECTION: COLORES DE BRUJA -->
   <section id="book">
     <div class="book-section">
       <div class="book-cover">
-        <img class="book-cover-img" alt="Witch's Colors Book Cover" />
+        <img class="book-cover-img" alt="Colores de Bruja Book Cover" />
       </div>
       <div class="book-info">
-        <span class="hero-tag">Upcoming Editorial Release</span>
-        <h2>Witch's Colors <span style="font-size:1.35rem; font-style:italic; color:var(--muted); font-weight:400;">(Colores de Bruja)</span></h2>
+        <span class="hero-tag">Upcoming Book Release</span>
+        <h2>Colores de Bruja</h2>
         <p>
-          A book where each painting dialogues with its inspiring song and aphorisms. An emotional map of resilience, inner search, and the alchemy of transforming pain into light.
+          A book where every painting dialogues with its inspiring song and aphorisms. An emotional map of resilience, inner search, and the alchemy of transforming pain into light.
         </p>
         <p>
           Currently in the final stages of editing. You can sign up to receive launch updates or reserve your signed copy.
         </p>
-        <a href="mailto:akozyra.arq@gmail.com?subject=Book%20Reservation%20-%20Witch's%20Colors&body=Hello%20Adriana%2C%20I%20would%20like%20to%20reserve%20a%20signed%20copy%20of%20Witch's%20Colors." class="btn btn-primary">Reserve / Inquire via Email</a>
+        <a href="mailto:akozyra.arq@gmail.com?subject=Reservation%20Colores%20de%20Bruja&body=Hello%20Adriana%2C%20I%20would%20like%20to%20reserve%20a%20signed%20copy%20of%20Colores%20de%20Bruja." class="btn btn-primary">Reserve / Inquire via Email</a>
       </div>
     </div>
   </section>
@@ -836,7 +859,7 @@
     <div class="contact-box">
       <h2>Let's Connect</h2>
       <p>
-        Inquiries regarding original oil paintings, hand-signed prints, exhibitions, or copies of <em>Witch's Colors</em>.
+        Inquiries regarding original oil paintings, signed prints, exhibitions, or copies of <em>Colores de Bruja</em>.
       </p>
       <div class="contact-methods">
         <a href="https://instagram.com/adriana_kozyra" target="_blank" rel="noopener" class="btn btn-light">Instagram @adriana_kozyra</a>
@@ -869,6 +892,25 @@
   </div>
 
   <script>
+    // =========================================================================
+    // ARS EXCHANGE RATE CONFIGURATION (Update this value to refresh all prices)
+    // =========================================================================
+    const COTIZACION_ARS = 1670;
+    const resolvedSrcMap = {};
+
+    function aPesos(usd) {
+      return "ARS $" + (usd * COTIZACION_ARS).toLocaleString("es-AR");
+    }
+
+    const tierA4 = document.getElementById("tier-ars-a4");
+    const tierA3 = document.getElementById("tier-ars-a3");
+    const tierLarge = document.getElementById("tier-ars-large");
+    const rateNote = document.getElementById("rate-note");
+    if (tierA4) tierA4.textContent = aPesos(25);
+    if (tierA3) tierA3.textContent = aPesos(45);
+    if (tierLarge) tierLarge.textContent = aPesos(85);
+    if (rateNote) rateNote.textContent = `Values in Argentine Pesos (ARS) calculated at reference rate (1 USD = $${COTIZACION_ARS.toLocaleString("es-AR")} ARS).`;
+
     const obras = [
       // Series 1: Art – Music – Life
       {
@@ -878,11 +920,11 @@
         category: "serie1",
         series: "ART – MUSIC – LIFE",
         tech: "Oil on canvas &bull; 50 x 70 cm",
-        desc: "The contained cry breaking through deep reds and shadows, transforming wounds into vital expression.",
+        desc: "The restrained cry breaking through deep reds and shadows, transforming the wound into vital expression.",
         song: "♪ Reaching Horizons — Angra",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -892,11 +934,11 @@
         category: "serie1",
         series: "ART – MUSIC – LIFE",
         tech: "Oil on canvas &bull; 50 x 70 cm &bull; 2008",
-        desc: "When I listen to music, my soul vibrates, bursts forth, and my hands begin to create.",
+        desc: "When I listen to music my soul vibrates, bursts forth, and my hands begin to create.",
         song: "♪ Tallulah — Sonata Arctica",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -909,8 +951,8 @@
         desc: "Every beginning holds the seed of a new light.",
         song: "♪ Awakening of the Being",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -923,8 +965,8 @@
         desc: "Walking toward the essential amid warm lights and mysteries, guided by intuition and inner music.",
         song: "♪ My Immortal — Evanescence",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -934,11 +976,11 @@
         category: "serie1",
         series: "ART – MUSIC – LIFE",
         tech: "Oil on canvas &bull; 50 x 70 cm",
-        desc: "The encounter between light and shadow: a threshold of stillness where what is hidden reveals its meaning.",
+        desc: "The meeting between light and twilight: a threshold of stillness where the hidden reveals its meaning.",
         song: "♪ Total Eclipse of the Heart — Bonnie Tyler",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -951,8 +993,8 @@
         desc: "The subtle harmony between strength and calm, when emotions find their center.",
         song: "♪ Gymnopédie No. 1 — Erik Satie",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -965,8 +1007,8 @@
         desc: "Where stillness ceases to be absence and becomes heartbeat, expansion, and full presence.",
         song: "♪ The Sound of Silence in the Soul",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -976,11 +1018,11 @@
         category: "serie1",
         series: "ART – MUSIC – LIFE",
         tech: "Oil on canvas &bull; 50 x 70 cm",
-        desc: "Rising again from one's own ashes with new wings, lightness, and clarity of soul.",
+        desc: "Rising again from one's own ashes with new wings, lightness, and clarity in the soul.",
         song: "♪ Mil veces lloro — Marilina Ross",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
 
@@ -992,11 +1034,11 @@
         category: "serie2",
         series: "LIGHTS AND SHADOWS",
         tech: "Oil on canvas &bull; 50 x 70 cm",
-        desc: "An unveiled gaze that speaks from the depths and asks to be recognized without masks.",
+        desc: "A naked gaze questioning from the depths, asking to be recognized without masks.",
         song: "♪ The Sound of Silence — Simon & Garfunkel",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -1006,11 +1048,11 @@
         category: "serie2",
         series: "LIGHTS AND SHADOWS",
         tech: "Oil on canvas &bull; 50 x 70 cm",
-        desc: "Inner labyrinths and oppressive structures right before the decisive leap toward freedom.",
-        song: "♪ Breaking Free",
+        desc: "The inner labyrinths and structures that oppress before the decisive impulse toward freedom.",
+        song: "♪ Breaking Free from Ties",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -1020,11 +1062,11 @@
         category: "serie2",
         series: "LIGHTS AND SHADOWS",
         tech: "Oil on canvas &bull; 50 x 70 cm",
-        desc: "The necessary wandering through the dark night of the soul, prelude to rediscovering one's own truth.",
+        desc: "The necessary wandering in the dark night of the soul, prelude to rediscovering one's truth.",
         song: "♪ Demons — Dan Reynolds",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -1034,11 +1076,11 @@
         category: "serie2",
         series: "LIGHTS AND SHADOWS",
         tech: "Oil on canvas &bull; 50 x 70 cm",
-        desc: "Integrating every fragment of light and shadow to inhabit one's own identity with authenticity.",
+        desc: "Integrating every fragment of light and shadow to inhabit one's identity with authenticity.",
         song: "♪ Somos uno — Axel & Abel Pintos",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -1059,8 +1101,8 @@
         desc: "The intimate reunion with oneself beneath the symbolic shelter of nature and silence.",
         song: "♪ Se puede — Marilina Ross",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
       {
@@ -1070,15 +1112,15 @@
         category: "serie2",
         series: "LIGHTS AND SHADOWS",
         tech: "Oil on canvas &bull; 50 x 70 cm",
-        desc: "The luminous synthesis of the journey walked: simply being, at peace with one's own essence.",
+        desc: "The luminous synthesis of the journey traveled: simply being, at peace with one's own essence.",
         song: "♪ Solo el amor — José Martí",
         originalAvailable: true,
-        priceOriginalInt: "USD 370",
-        priceOriginalLocal: "Argentina: USD 220",
+        priceOriginalUsd: 220,
+        priceOriginalText: "USD 370 (Local Arg: USD 220)",
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
 
-      // Series 3: Donated Works (Originals not available; signed prints only)
+      // Series 3: Donated Works (Originals unavailable; signed prints only)
       {
         id: 15,
         title: "Giving Oneself",
@@ -1087,7 +1129,7 @@
         category: "donacion",
         series: "DONATED WORKS",
         tech: "Donated artwork &bull; Signed print only",
-        desc: "Giving one's heart unreservedly, transforming art into a gesture of shared love.",
+        desc: "Offering the heart without reservation, transforming art into a gesture of shared love.",
         song: "♪ Song of Surrender",
         originalAvailable: false,
         printsUsd: { a4: 25, a3: 45, large: 85 }
@@ -1111,8 +1153,8 @@
         category: "donacion",
         series: "DONATED WORKS",
         tech: "Donated artwork &bull; Signed print only",
-        desc: "Releasing the ties of the past and taking flight toward a space of peace and lightness.",
-        song: "♪ Untethered Flight",
+        desc: "Releasing the moorings of the past and taking flight toward a space of peace and lightness.",
+        song: "♪ Flight Without Ties",
         originalAvailable: false,
         printsUsd: { a4: 25, a3: 45, large: 85 }
       },
@@ -1124,7 +1166,7 @@
         category: "donacion",
         series: "DONATED WORKS",
         tech: "Lines and color on paper &bull; A4 &bull; 2008",
-        desc: "Like a free bird in free flight; that is how I wish you to be.",
+        desc: "Like a free bird, in free flight; that is how I wish you to be.",
         song: "♪ Danza — Marilina Ross & Ivano Fossati",
         originalAvailable: false,
         printsUsd: { a4: 25, a3: 45, large: 85 }
@@ -1136,7 +1178,7 @@
         category: "donacion",
         series: "DONATED WORKS",
         tech: "Donated artwork &bull; Signed print only",
-        desc: "A lullaby turned into color: tenderness, warmth, and a gentle melody cradling the soul.",
+        desc: "A lullaby turned into color: tenderness, shelter, and a gentle melody cradling the soul.",
         song: "♪ Nana — WarCry",
         originalAvailable: false,
         printsUsd: { a4: 25, a3: 45, large: 85 }
@@ -1209,24 +1251,23 @@
         category: "donacion",
         series: "DONATED WORKS",
         tech: "Donated triptych &bull; Signed print only",
-        desc: "A visual hymn to existence in its fullest breadth: color, movement, and transcendence.",
-        song: "♪ Alpha & Omega — Stratovarius",
+        desc: "The steady pulse of existence blooming, expanding, and celebrating the miracle of being alive.",
+        song: "♪ Song to Life",
         originalAvailable: false,
         printsUsd: { a4: 25, a3: 45, large: 85 }
       }
     ];
 
-    const resolvedSrcMap = {};
-
     function cargarImagenConFallback(imgEl, baseName, extraBases = [], obraId = null) {
       const bases = Array.from(new Set([baseName, ...extraBases]));
       const exts = ["jpg", "JPG", "jpeg", "JPEG", "png", "PNG", "webp", "WEBP", "bmp", "BMP"];
-      const folders = ["imagenes/", ""];
+      const folders = ["imágenes/", "imagenes/", ""];
       const candidates = [];
 
       bases.forEach(b => {
         if (/\.(jpg|jpeg|png|webp|bmp)$/i.test(b)) {
           candidates.push(b);
+          if (!b.startsWith("imágenes/")) candidates.push("imágenes/" + b);
           if (!b.startsWith("imagenes/")) candidates.push("imagenes/" + b);
         } else {
           folders.forEach(folder => {
@@ -1242,7 +1283,7 @@
         if (idx >= candidates.length) {
           const hint = imgEl.parentElement && imgEl.parentElement.querySelector(".img-fallback-hint");
           if (hint) {
-            hint.textContent = `Expected file: imagenes/${baseName}.jpg`;
+            hint.textContent = `Expected file: imágenes/${baseName}.jpg`;
             hint.style.display = "block";
           }
           return;
@@ -1266,28 +1307,31 @@
         ? `<div class="orig-row">
              <span class="orig-label">Original Oil:</span>
              <span class="orig-price">
-               ${obra.priceOriginalInt}
-               <span class="orig-sub">${obra.priceOriginalLocal}</span>
+               ${obra.priceOriginalText}
+               <span class="orig-ars">Arg: ${aPesos(obra.priceOriginalUsd)}</span>
              </span>
            </div>`
-        : `<div class="orig-row"><span class="orig-label">Original Oil:</span><span class="orig-unavail">Not available (Donated)</span></div>`;
+        : `<div class="orig-row"><span class="orig-label">Original Oil:</span><span class="orig-unavail">Unavailable (Donated)</span></div>`;
 
       return `
         <div class="art-pricing-panel">
           ${origHtml}
-          <div class="prints-label">Signed Fine Art Prints:</div>
+          <div class="prints-label">Signed Prints:</div>
           <div class="prints-chips">
             <div class="print-chip">
               <span>A4</span>
               <strong>USD ${obra.printsUsd.a4}</strong>
+              <span class="chip-ars">${aPesos(obra.printsUsd.a4)}</span>
             </div>
             <div class="print-chip">
               <span>A3</span>
               <strong>USD ${obra.printsUsd.a3}</strong>
+              <span class="chip-ars">${aPesos(obra.printsUsd.a3)}</span>
             </div>
             <div class="print-chip">
               <span>50×70 cm</span>
               <strong>USD ${obra.printsUsd.large}</strong>
+              <span class="chip-ars">${aPesos(obra.printsUsd.large)}</span>
             </div>
           </div>
         </div>
@@ -1324,8 +1368,8 @@
 
       const actionLabel = obra.originalAvailable ? "Inquire" : "Order Print";
       const mailSubject = obra.originalAvailable
-        ? `Artwork Inquiry: ${obra.title} (No. ${obra.id})`
-        : `Signed Print Order: ${obra.title} (No. ${obra.id})`;
+        ? `Artwork inquiry: ${obra.title} (No. ${obra.id})`
+        : `Signed print order: ${obra.title} (No. ${obra.id})`;
       const mailUrl = `mailto:akozyra.arq@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(`Hello Adriana, I would like to inquire about "${obra.title}" (No. ${obra.id}).`)}`;
 
       body.innerHTML = `
@@ -1369,6 +1413,7 @@
 
     const bioImg = document.getElementById("bio-portrait");
     if (bioImg) {
+      bioImg.loading = "lazy";
       cargarImagenConFallback(bioImg, "adriana-bio", [
         "adriana-bio",
         "adriana",
@@ -1377,6 +1422,7 @@
     }
 
     document.querySelectorAll(".book-cover-img").forEach(coverImg => {
+      coverImg.loading = "lazy";
       cargarImagenConFallback(coverImg, "portada-libro", [
         "portada-libro.jpg.jpg",
         "portada-libro.jpg.png",
@@ -1390,7 +1436,7 @@
     }
 
     function abrirModal(obra) {
-      document.getElementById("modalImg").src = resolvedSrcMap[obra.id] || `imagenes/${obra.file}.jpg`;
+      document.getElementById("modalImg").src = resolvedSrcMap[obra.id] || `imágenes/${obra.file}.jpg`;
       document.getElementById("modalSeries").textContent = obra.series;
       document.getElementById("modalTitle").textContent = `${obra.id}. ${obra.title}`;
       document.getElementById("modalTechnique").innerHTML = obra.tech;
@@ -1403,8 +1449,8 @@
       );
 
       const mailSubject = obra.originalAvailable
-        ? `Artwork Inquiry: ${obra.title} (No. ${obra.id})`
-        : `Signed Print Order: ${obra.title} (No. ${obra.id})`;
+        ? `Artwork inquiry: ${obra.title} (No. ${obra.id})`
+        : `Signed print order: ${obra.title} (No. ${obra.id})`;
       document.getElementById("modalConsultBtn").href = `mailto:akozyra.arq@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(`Hello Adriana, I would like to inquire about "${obra.title}" (No. ${obra.id}).`)}`;
       document.getElementById("artModal").classList.add("open");
     }
