@@ -874,19 +874,19 @@
 
   <!-- MODAL DE VISTA AMPLIADA -->
   <div class="modal" id="artModal" onclick="cerrarModal(event)">
-    <div class="modal-content" onclick="event.stopPropagation()">
-      <button class="modal-close" onclick="cerrarModal()">&times;</button>
+    <div class="modal-content">
+      <button type="button" class="modal-close" aria-label="Cerrar" onclick="cerrarModal()">&times;</button>
       <div class="modal-img">
-        <img id="modalImg" src="" alt="" />
+        <img id="modalImg" src="" alt="Vista ampliada de la obra" />
       </div>
       <div class="modal-details">
-        <span class="hero-tag" id="modalSeries"></span>
-        <h3 id="modalTitle" style="font-size: 1.9rem; margin-bottom: 0.3rem;"></h3>
-        <div id="modalTechnique" style="font-size: 0.85rem; color: var(--muted); margin-bottom: 1rem;"></div>
-        <p id="modalDescription" style="font-family: Georgia, serif; font-style: italic; font-size: 1.05rem; margin-bottom: 0.85rem; color: #38332f;"></p>
-        <div id="modalSong" style="font-size: 0.82rem; font-style: italic; color: var(--accent); margin-bottom: 1.1rem; font-weight: 500;"></div>
-        <div id="modalPrices"></div>
-        <a id="modalConsultBtn" href="#" class="btn btn-primary" style="text-align: center;">Consultar esta obra</a>
+        <div id="modalSeries" class="art-series-label"></div>
+        <h3 id="modalTitle" style="font-size: 1.75rem; margin-bottom: 0.25rem;"></h3>
+        <div id="modalTechnique" class="art-meta"></div>
+        <blockquote id="modalDescription" class="art-desc"></blockquote>
+        <div id="modalSong" class="art-song"></div>
+        <div id="modalPrices" class="art-pricing-panel" style="margin-bottom: 1.3rem;"></div>
+        <a id="modalConsultBtn" href="#" class="btn btn-primary" style="text-align: center;">Consultar por esta obra</a>
       </div>
     </div>
   </div>
