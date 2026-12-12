@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adriana Kozyra | Pintora y escritora de emociones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #f8f3ec;
+      --bg-paper: #fdfaf5;
+      --bg-card: #ffffff;
+      --ink-dark: #26211e;
+      --ink-muted: #5c544e;
+      --ink-soft: #7a7067;
+      --accent-gold: #b88a44;
+      --accent-ochre: #9c6b30;
+      --border-soft: #e6ddd0;
+      --border-gold: #c59b5f;
+      --shadow-soft: 0 8px 28px rgba(38, 33, 30, 0.05);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--bg-cream);
+      color: var(--ink-dark);
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 600;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* HEADER / NAV */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(253, 250, 245, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .nav-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; flex-direction: column; }
+    .brand-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      line-height: 1.1;
+    }
+    .brand-sub {
+      font-size: 0.65rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent-ochre);
+      margin-top: 3px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+    nav a:hover { color: var(--accent-ochre); }
+    .lang-btn {
+      border: 1px solid var(--border-gold);
+      background: transparent;
+      color: var(--accent-ochre);
+      padding: 4px 11px;
+      border-radius: 4px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .lang-btn:hover {
+      background: var(--accent-ochre);
+      color: #ffffff;
+      border-color: var(--accent-ochre);
+    }
+
+    /* HERO */
+    .hero {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 64px 24px 72px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: clamp(2.8rem, 5vw, 4.2rem);
+      line-height: 1.05;
+      color: var(--ink-dark);
+      margin-bottom: 10px;
+    }
+    .hero-sub {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.75rem;
+      color: var(--accent-ochre);
+      margin-bottom: 20px;
+    }
+    .hero p {
+      color: var(--ink-muted);
+      font-size: 0.98rem;
+      max-width: 540px;
+      margin-bottom: 30px;
+    }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--accent-ochre);
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 5px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      border: 1px solid var(--accent-ochre);
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-block;
+    }
+    .btn-primary:hover { background: #835723; }
+    .btn-outline {
+      background: transparent;
+      color: var(--ink-dark);
+      padding: 12px 24px;
+      border-radius: 5px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      border: 1px solid var(--border-gold);
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-block;
+    }
+    .btn-outline:hover { background: #efe7db; }
+    .hero-art {
+      background: var(--bg-card);
+      padding: 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-soft);
+      text-align: center;
+    }
+    .hero-art img {
+      width: 100%;
+      max-height: 440px;
+      object-fit: cover;
+      border-radius: 4px;
+      display: block;
+    }
+    .hero-caption {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+    }
+
+    /* SECTIONS COMMON */
+    section { padding: 72px 24px; }
+    .section-alt { background-color: var(--bg-paper); border-top: 1px solid var(--border-soft); border-bottom: 1px solid var(--border-soft); }
+    .container { max-width: 1180px; margin: 0 auto; }
+    .section-header { text-align: center; max-width: 720px; margin: 0 auto 44px; }
+    .section-header h2 { font-size: clamp(2.1rem, 3.8vw, 2.9rem); margin-bottom: 12px; }
+    .section-header p { color: var(--ink-muted); font-size: 0.95rem; }
+
+    /* SOBRE MI */
+    .bio-grid {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 44px;
+      align-items: start;
+    }
+    .bio-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 18px;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+    }
+    .bio-card img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-bottom: 14px;
+    }
+    .bio-card h3 { font-size: 1.5rem; margin-bottom: 4px; }
+    .bio-card span {
+      font-size: 0.75rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent-ochre);
+      font-weight: 600;
+    }
+    .bio-text h3 { font-size: 1.75rem; margin-bottom: 14px; color: var(--ink-dark); }
+    .bio-text h4 { font-size: 1.45rem; margin: 24px 0 10px; color: var(--accent-ochre); }
+    .bio-text p { color: var(--ink-muted); font-size: 0.94rem; margin-bottom: 14px; }
+
+    /* FILTROS GALERIA */
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+    .filter-btn {
+      padding: 8px 18px;
+      border-radius: 24px;
+      border: 1px solid var(--border-gold);
+      background: var(--bg-card);
+      color: var(--ink-muted);
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--accent-ochre);
+      color: #fff;
+      border-color: var(--accent-ochre);
+    }
+
+    /* GALLERY GRID */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 28px;
+    }
+    .art-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .art-img-box {
+      position: relative;
+      background: #efe9e0;
+      aspect-ratio: 4/3;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .art-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .art-card:hover .art-img-box img { transform: scale(1.03); }
+    .art-num {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(38, 33, 30, 0.82);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+    .art-badge-status {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(156, 107, 48, 0.92);
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+    .art-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+    .art-series {
+      font-size: 0.7rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent-ochre);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .art-title { font-size: 1.55rem; margin-bottom: 4px; line-height: 1.2; }
+    .art-meta { font-size: 0.8rem; color: var(--ink-soft); margin-bottom: 12px; }
+    .art-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.08rem;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+    .art-song {
+      font-size: 0.78rem;
+      color: var(--accent-ochre);
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    /* PRICING BOX INSIDE CARD */
+    .price-box {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 14px;
+      margin-bottom: 16px;
+      font-size: 0.8rem;
+    }
+    .orig-price {
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1px dashed var(--border-soft);
+      color: var(--ink-dark);
+      font-weight: 600;
+    }
+    .orig-price.unavailable { color: var(--accent-ochre); font-weight: 600; }
+    .orig-price.unavailable span {
+      display: block;
+      font-weight: 400;
+      color: var(--ink-muted);
+      font-size: 0.75rem;
+      margin-top: 2px;
+    }
+
+    /* PRINT TYPE TABS & SIZE BUTTONS IN CARD */
+    .print-type-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .ptype-btn {
+      padding: 6px 6px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      border-radius: 4px;
+      border: 1px solid var(--border-gold);
+      background: #fff;
+      color: var(--ink-muted);
+      cursor: pointer;
+      text-align: center;
+      line-height: 1.25;
+      transition: 0.15s;
+    }
+    .ptype-btn.active {
+      background: var(--accent-gold);
+      color: #fff;
+      border-color: var(--accent-gold);
+    }
+    .psize-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .psize-btn {
+      padding: 5px 4px;
+      font-size: 0.72rem;
+      border-radius: 4px;
+      border: 1px solid var(--border-soft);
+      background: #fff;
+      color: var(--ink-dark);
+      cursor: pointer;
+      text-align: center;
+    }
+    .psize-btn.active {
+      border-color: var(--ink-dark);
+      background: var(--ink-dark);
+      color: #fff;
+      font-weight: 600;
+    }
+    .selected-print-summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: var(--accent-ochre);
+      font-weight: 700;
+      padding-top: 4px;
+    }
+    .selected-print-summary span.ars-tag {
+      font-weight: 500;
+      color: var(--ink-muted);
+      font-size: 0.76rem;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .btn-sm {
+      padding: 9px 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border-radius: 5px;
+      text-align: center;
+      cursor: pointer;
+      border: 1px solid var(--border-gold);
+    }
+    .btn-sm-outline { background: #fff; color: var(--ink-dark); }
+    .btn-sm-outline:hover { background: var(--bg-paper); }
+    .btn-sm-fill { background: var(--accent-ochre); color: #fff; border-color: var(--accent-ochre); }
+    .btn-sm-fill:hover { background: #835723; }
+
+    /* SECCION LAMINAS COMPLETA */
+    .prints-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 28px;
+      margin-top: 20px;
+    }
+    .print-tier-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 8px;
+      padding: 34px 28px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .print-tier-card.standard {
+      border: 1px solid var(--border-soft);
+    }
+    .tier-badge {
+      display: inline-block;
+      background: var(--accent-gold);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+      padding: 5px 14px;
+      border-radius: 20px;
+      text-transform: uppercase;
+    }
+    .tier-title { font-size: 1.7rem; margin: 14px 0 4px; }
+    .tier-subtitle { font-size: 0.86rem; color: var(--ink-soft); margin-bottom: 12px; }
+    .tier-price-big {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent-ochre);
+      margin-bottom: 18px;
+    }
+    .tier-size-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+    .tier-size-btn {
+      padding: 7px 13px;
+      border-radius: 5px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-paper);
+      color: var(--ink-dark);
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .tier-size-btn.active {
+      background: var(--accent-ochre);
+      color: #fff;
+      border-color: var(--accent-ochre);
+    }
+    .specs-list {
+      list-style: none;
+      border-top: 1px solid var(--border-soft);
+      padding-top: 18px;
+      font-size: 0.87rem;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+    .specs-list li { margin-bottom: 11px; }
+    .specs-list li strong { color: var(--ink-dark); }
+
+    /* LIBRO COLORES DE BRUJA */
+    .book-grid {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .book-cover {
+      background: var(--bg-card);
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-soft);
+    }
+    .book-cover img { width: 100%; border-radius: 4px; display: block; }
+    .book-tag {
+      font-size: 0.72rem;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--accent-ochre);
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: block;
+    }
+    .book-info h2 { font-size: 2.5rem; margin-bottom: 14px; }
+    .book-info p { color: var(--ink-muted); font-size: 0.95rem; margin-bottom: 16px; max-width: 600px; }
+
+    /* CONTACTO & FOOTER */
+    .contact-box {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+    .contact-pill {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      padding: 12px 22px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent-ochre);
+    }
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      border-top: 1px solid var(--border-soft);
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      background: var(--bg-paper);
+    }
+
+    /* MODAL */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(25, 21, 19, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 999;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--bg-card);
+      max-width: 820px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 8px;
+      padding: 28px;
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 16px;
+      background: none;
+      border: none;
+      font-size: 1.7rem;
+      cursor: pointer;
+      color: var(--ink-muted);
+    }
+    .modal-card img {
+      width: 100%;
+      max-height: 420px;
+      object-fit: contain;
+      border-radius: 4px;
+      background: #f4efe8;
+    }
+
+    @media (max-width: 860px) {
+      .hero, .bio-grid, .book-grid, .modal-card {
+        grid-template-columns: 1fr;
+      }
+      .bio-card { max-width: 340px; margin: 0 auto; }
+      .book-cover { max-width: 280px; margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-name">Adriana Kozyra</span>
+        <span class="brand-sub">| Pintora y escritora de emociones</span>
+      </a>
+      <nav>
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#obras">Obras</a>
+        <a href="#laminas">Láminas y Reproducciones</a>
+        <a href="#libro">Colores de Bruja</a>
+        <a href="#contacto">Contacto</a>
+        <a href="index-en.html" class="lang-btn" title="Switch to English">EN</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>Universo</h1>
+      <div class="hero-sub">Color, música y palabra</div>
+      <p>Un espacio donde convergen la arquitectura, la pintura al óleo, la música y la literatura. Obras originales, láminas Fine Art y decorativas, y el libro <em>Colores de Bruja</em>.</p>
+      <div class="hero-btns">
+        <a href="#obras" class="btn-primary">Explorar Galería de Obras</a>
+        <a href="#libro" class="btn-outline">Conocer "Colores de Bruja"</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="imagenes/4%20-busqueda.webp" alt="Búsqueda — Óleo sobre lienzo" />
+      <div class="hero-caption"><strong>"Búsqueda"</strong> — Óleo sobre lienzo (50 x 70 cm)</div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Sobre Mí</h2>
+        <p>De la estructura arquitectónica a la alquimia emocional del color y la palabra.</p>
+      </div>
+      <div class="bio-grid">
+        <div class="bio-card">
+          <img src="imagenes/adriana-bio.webp" alt="Adriana Kozyra" loading="lazy" />
+          <h3>Adriana Kozyra</h3>
+          <span>Arquitecta • Pintora • Escritora</span>
+        </div>
+        <div class="bio-text">
+          <h3>Arquitecta, pintora y escritora</h3>
+          <p>Arquitecta, egresada en 1987 de la Facultad de Arquitectura y Urbanismo de la Universidad de Buenos Aires (UBA). Soy Arquitecta Social del Campo Popular; formé parte de la Asociación Civil Madre Tierra, acompañando a familias de Cuartel V (Moreno), Morón Sur e Ituzaingó —barrios del oeste del conurbano bonaerense— por el derecho a la tierra, la vivienda y un hábitat adecuado.</p>
+          <p>En el año 2007 me convertí en <strong><em>"Pintora y escritora de emociones"</em></strong> hasta hoy.</p>
+
+          <h4>Expresarme a través de la pintura y las palabras</h4>
+          <p>Quiero contarles mi propia experiencia de expresar por medio de la pintura aquello que mis palabras no podían hacer. La música es como un mantra que me va conectando con mi esencia, con lo más profundo de mí, esa parte que mi racionalidad no deja aflorar; por eso la libero de ataduras, normas y estructuras: tiene que ser libre, y para serlo no tengo que condicionar mi expresión.</p>
+          <p>La música comienza a latir al unísono primero con mi corazón, luego con cada fibra de mi cuerpo hasta encontrar a mi alma; allí ella quiere estallar. Cuanto más fuerte la escucho, más me va envolviendo, creando un universo propio en que estoy yo y mi expresión.</p>
+          <p>Si estoy conectada con mis fibras internas, esas líneas que voy trazando en una hoja —que parecen garabatos— cobran sentido: al detenerme y observarlas, nace una nueva figura que ha estado ahí por mucho tiempo. Luego comienzan a estallar los colores que me acompañan en ese momento; cada sentimiento va generando distintos matices. Transformé mis pinturas en palabras que me arrullaban en el oído lo que significan para mí, y así me llevaron a escribir <strong>Colores de Bruja</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA DE OBRAS -->
+  <section id="obras">
+    <div class="container">
+      <div class="section-header">
+        <h2>Galería de Obras</h2>
+        <p>Explora mis series de óleos originales, obras en Colección Privada y Donación, y selecciona en cada pieza entre láminas Fine Art / Giclée Firmadas o Decorativas Estándar.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" onclick="filterGallery('todas', this)">Todas las Obras (22)</button>
+        <button class="filter-btn" onclick="filterGallery('Arte – Música – Vida', this)">Arte – Música – Vida</button>
+        <button class="filter-btn" onclick="filterGallery('Luces y Sombras', this)">Luces y Sombras</button>
+        <button class="filter-btn" onclick="filterGallery('Colección Privada', this)">Colección Privada</button>
+        <button class="filter-btn" onclick="filterGallery('Donación', this)">Donación</button>
+      </div>
+
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN LÁMINAS Y REPRODUCCIONES (CON DETALLES COMPLETOS) -->
+  <section id="laminas" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Láminas y Reproducciones</h2>
+        <p>Todas mis obras —incluyendo las pertenecientes a Colección Privada y Donación— pueden adquirirse en dos calidades de impresión y tres medidas disponibles:</p>
+      </div>
+
+      <div class="prints-grid-2">
+        <!-- OPCIÓN 1: FINE ART / GICLÉE -->
+        <div class="print-tier-card">
+          <div>
+            <div style="text-align: center;">
+              <span class="tier-badge">Edición Limitada · Calidad Museo</span>
+              <h3 class="tier-title">Láminas Fine Art / Giclée Firmadas</h3>
+              <div id="sec-medida-fineart" class="tier-subtitle">A4 · 21 × 30 cm</div>
+              <div id="sec-precio-fineart" class="tier-price-big">USD 40 · ARS $66.800</div>
+            </div>
+
+            <div class="tier-size-buttons">
+              <button type="button" class="tier-size-btn active" onclick="selectSectionPrint('fineart', 40, 'A4 · 21 × 30 cm', this)">A4 (21×30 cm)</button>
+              <button type="button" class="tier-size-btn" onclick="selectSectionPrint('fineart', 70, 'A3 · 30 × 42 cm', this)">A3 (30×42 cm)</button>
+              <button type="button" class="tier-size-btn" onclick="selectSectionPrint('fineart', 130, 'Grande · 50 × 70 cm', this)">Grande (50×70 cm)</button>
+            </div>
+
+            <ul class="specs-list">
+              <li><strong>Soporte:</strong> Papel 100 % algodón libre de ácido (calidad museo, 300 g/m²), que garantiza la máxima conservación sin amarillear con el paso del tiempo.</li>
+              <li><strong>Impresión:</strong> Sistema Giclée profesional con tintas pigmentadas de archivo, logrando una fidelidad cromática absoluta, negros profundos y una durabilidad superior a los 100 años.</li>
+              <li><strong>Autenticidad:</strong> Cada pieza está firmada y numerada a mano por la artista e incluye certificado de autenticidad.</li>
+              <li><strong>Presentación y entrega:</strong> Se entregan sin marco en tubo rígido protector, o bien <em>enmarcadas o con paspartú</em> a convenir por privado.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- OPCIÓN 2: DECORATIVAS ESTÁNDAR -->
+        <div class="print-tier-card standard">
+          <div>
+            <div style="text-align: center;">
+              <span class="tier-badge" style="background: #c89d54;">Edición Abierta · Alta Definición</span>
+              <h3 class="tier-title">Láminas Decorativas Estándar</h3>
+              <div id="sec-medida-standard" class="tier-subtitle">A4 · 21 × 30 cm</div>
+              <div id="sec-precio-standard" class="tier-price-big">USD 15 · ARS $25.050</div>
+            </div>
+
+            <div class="tier-size-buttons">
+              <button type="button" class="tier-size-btn active" onclick="selectSectionPrint('standard', 15, 'A4 · 21 × 30 cm', this)">A4 (21×30 cm)</button>
+              <button type="button" class="tier-size-btn" onclick="selectSectionPrint('standard', 25, 'A3 · 30 × 42 cm', this)">A3 (30×42 cm)</button>
+              <button type="button" class="tier-size-btn" onclick="selectSectionPrint('standard', 50, 'Grande · 50 × 70 cm', this)">Grande (50×70 cm)</button>
+            </div>
+
+            <ul class="specs-list">
+              <li><strong>Soporte:</strong> Papel ilustración mate de alto gramaje (300 g/m²), con excelente cuerpo, rigidez y acabado suave sin reflejos.</li>
+              <li><strong>Impresión:</strong> Impresión digital de alta definición (HD) con tintas de alta resistencia, ideal para realzar los colores y detalles de la obra original.</li>
+              <li><strong>Presentación y entrega:</strong> Edición abierta (sin numerar). Se entregan en tubo rígido protector, o bien <em>enmarcadas o con paspartú</em> a convenir por privado.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <p style="text-align: center; font-size: 0.82rem; color: var(--ink-soft); margin-top: 28px;">
+        Valores en pesos argentinos (ARS) calculados a cotización de referencia (1 USD = $1.670 ARS). Selecciona cualquier obra en la galería superior para consultar su disponibilidad.
+      </p>
+    </div>
+  </section>
+
+  <!-- LIBRO COLORES DE BRUJA -->
+  <section id="libro">
+    <div class="container">
+      <div class="book-grid">
+        <div class="book-cover">
+          <img src="imagenes/portada-libro.jpg.webp" alt="Portada libro Colores de Bruja" loading="lazy" />
+        </div>
+        <div class="book-info">
+          <span class="book-tag">Próximo Lanzamiento Editorial</span>
+          <h2>Colores de Bruja</h2>
+          <p>Un libro donde cada pintura dialoga con su canción inspiradora y sus aforismos. Un mapa emocional sobre la resiliencia, la búsqueda interior y la alquimia de transformar el dolor en luz.</p>
+          <p>Actualmente en etapa final de edición. Puedes anotarte para recibir aviso de lanzamiento o reservar tu ejemplar dedicado.</p>
+          <a href="mailto:akozyra.arq@gmail.com?subject=Reserva%20/%20Consulta%20Libro%20Colores%20de%20Bruja" class="btn-primary">Reservar / Consultar por Correo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section-alt">
+    <div class="container">
+      <div class="contact-box">
+        <h2 style="font-size: 2.5rem; margin-bottom: 12px;">Conectemos</h2>
+        <p style="color: var(--ink-muted); font-size: 0.95rem;">Consultas por óleos originales, láminas Fine Art o decorativas, enmarcados, exhibiciones o ejemplares de <em>Colores de Bruja</em>.</p>
+        <div class="contact-links">
+          <a href="https://instagram.com/adriana_kozyra" target="_blank" rel="noopener" class="contact-pill">Instagram @adriana_kozyra</a>
+          <a href="mailto:akozyra.arq@gmail.com" class="contact-pill">akozyra.arq@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Adriana Kozyra — Todos los derechos reservados.
+  </footer>
+
+  <!-- MODAL DETALLE DE OBRA -->
+  <div id="art-modal" class="modal-backdrop" onclick="closeModal(event)">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="forceCloseModal()">×</button>
+      <img id="modal-img" src="" alt="" />
+      <div>
+        <div id="modal-series" class="art-series"></div>
+        <h3 id="modal-title" style="font-size: 2rem; margin-bottom: 6px;"></h3>
+        <div id="modal-meta" class="art-meta"></div>
+        <p id="modal-quote" class="art-quote" style="font-size: 1.2rem; margin: 14px 0;"></p>
+        <div id="modal-song" class="art-song" style="margin-bottom: 16px;"></div>
+        <div id="modal-status" style="font-size: 0.88rem; color: var(--ink-dark); font-weight: 600; margin-bottom: 18px;"></div>
+        <a id="modal-mail" href="" class="btn-primary" style="width: 100%; text-align: center;">Consultar por esta obra</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ARS_RATE = 1670;
+
+    const PRINT_OPTIONS = {
+      fineart: {
+        label: "Fine Art / Giclée Firmada (Edición Limitada)",
+        sizes: [
+          { code: "A4", name: "A4 (21×30 cm)", usd: 40 },
+          { code: "A3", name: "A3 (30×42 cm)", usd: 70 },
+          { code: "Grande", name: "Grande (50×70 cm)", usd: 130 }
+        ]
+      },
+      standard: {
+        label: "Lámina Decorativa Estándar",
+        sizes: [
+          { code: "A4", name: "A4 (21×30 cm)", usd: 15 },
+          { code: "A3", name: "A3 (30×42 cm)", usd: 25 },
+          { code: "Grande", name: "Grande (50×70 cm)", usd: 50 }
+        ]
+      }
+    };
+
+    // status: 'available' | 'private' | 'donation'
+    const ARTWORKS = [
+      { id: 1, title: "Silencio y dolor", series: "Arte – Música – Vida", meta: "Óleo sobre lienzo • 50 x 70 cm", quote: "El grito contenido que se abre paso entre rojos profundos y sombras, transformando la herida en expresión vital.", song: "♪ Reaching Horizons — Angra", img: "imagenes/1%20-silencio%20y%20dolor.webp", status: "available" },
+      { id: 2, title: "Madre", series: "Arte – Música – Vida", meta: "Óleo sobre lienzo • 50 x 70 cm • 2008", quote: "Cuando escucho la música mi alma vibra, estalla y mis manos comienzan a crear.", song: "♪ Tallulah — Sonata Ártica", img: "imagenes/2%20-madre.webp", status: "available" },
+      { id: 3, title: "Nacimiento", series: "Arte – Música – Vida", meta: "Óleo sobre lienzo • 50 x 70 cm • 2012", quote: "Cada comienzo guarda la semilla de una nueva luz.", song: "♪ Despertar del ser", img: "imagenes/3%20-nacimiento.webp", status: "available" },
+      { id: 4, title: "Búsqueda", series: "Arte – Música – Vida", meta: "Óleo sobre lienzo • 50 x 70 cm", quote: "Caminar hacia lo esencial entre luces cálidas y misterios, guiada por la intuición y la música interior.", song: "♪ My Immortal — Evanescence", img: "imagenes/4%20-busqueda.webp", status: "available" },
+      { id: 5, title: "Eclipse", series: "Arte – Música – Vida", meta: "Óleo sobre lienzo • 50 x 70 cm", quote: "El encuentro entre la luz y la penumbra: un umbral de quietud donde lo oculto revela su sentido.", song: "♪ Eclipse total del corazón — Bonnie Tyler", img: "imagenes/5%20-eclipse.webp", status: "available" },
+      { id: 6, title: "Equilibrio", series: "Arte – Música – Vida", meta: "Óleo sobre lienzo • 50 x 70 cm", quote: "La armonía sutil entre la fuerza y la calma, cuando las emociones encuentran su centro.", song: "♪ Gymnopédie N.º 1 — Erik Satie", img: "imagenes/6%20-equilibrio.webp", status: "available" },
+      { id: 7, title: "Silencio y vida", series: "Arte – Música – Vida", meta: "Óleo sobre lienzo • 50 x 70 cm", quote: "Donde la quietud deja de ser ausencia para convertirse en latido, expansión y presencia plena.", song: "♪ El sonido del silencio en el alma", img: "imagenes/7%20-silencio%20y%20vida.webp", status: "available" },
+      { id: 8, title: "Renacer", series: "Arte – Música – Vida", meta: "Óleo sobre lienzo • 50 x 70 cm", quote: "Volver a nacer desde las propias cenizas con alas nuevas, ligereza y claridad en el alma.", song: "♪ Mil veces lloro — Marilina Ross", img: "imagenes/8%20-renacer.webp", status: "available" },
+      { id: 9, title: "Mírame", series: "Luces y Sombras", meta: "Óleo sobre lienzo • 50 x 70 cm • Colección Privada", quote: "Una mirada desnuda que interpela desde lo profundo y pide ser reconocida sin máscaras.", song: "♪ Los sonidos del silencio — Simon & Garfunkel", img: "imagenes/9%20-mirame.webp", status: "private" },
+      { id: 10, title: "Atrapada", series: "Luces y Sombras", meta: "Óleo sobre lienzo • 50 x 70 cm", quote: "Los laberintos internos y las estructuras que oprimen antes del impulso decisivo hacia la libertad.", song: "♪ Liberar las ataduras", img: "imagenes/10%20-atrapada.webp", status: "available" },
+      { id: 11, title: "Perdida", series: "Luces y Sombras", meta: "Óleo sobre lienzo • 50 x 70 cm", quote: "El extravío necesario en la noche del alma, preludio del reencuentro con la propia verdad.", song: "♪ Demons — Dan Reynolds", img: "imagenes/11%20-perdida.webp", status: "available" },
+      { id: 12, title: "Individuación", series: "Luces y Sombras", meta: "Óleo sobre lienzo • 50 x 70 cm", quote: "Integrar cada fragmento de luz y de sombra para habitar la propia identidad con autenticidad.", song: "♪ Somos uno — Axel & Abel Pintos", img: "imagenes/12%20-individuacion.webp", status: "available" },
+      { id: 13, title: "Encontrarme", series: "Luces y Sombras", meta: "Óleo sobre lienzo • 50 x 70 cm • Colección Privada", quote: "El reencuentro íntimo con una misma bajo la cobija simbólica de la naturaleza y el silencio.", song: "♪ Se puede — Marilina Ross", img: "imagenes/13%20-encontrarme.webp", status: "private" },
+      { id: 14, title: "Ser", series: "Luces y Sombras", meta: "Óleo sobre lienzo • 50 x 70 cm • Colección Privada", quote: "La síntesis luminosa del camino recorrido: simplemente ser, en paz con la propia esencia.", song: "♪ Solo el amor — José Martí", img: "imagenes/14%20-ser.webp", status: "private" },
+      { id: 15, title: "Darse", series: "Donación", meta: "Obra donada • Disponible en láminas", quote: "Entregar el corazón sin reservas, transformando el arte en un gesto de amor compartido.", song: "♪ Canto de entrega", img: "imagenes/15%20-darse.webp", status: "donation" },
+      { id: 16, title: "Plenitud", series: "Luces y Sombras", meta: "Óleo sobre lienzo • Colección Privada", quote: "La expansión del espíritu cuando el color se vuelve celebración, gratitud y horizonte abierto.", song: "♪ Miedo a la alegría — Marilina Ross", img: "imagenes/16%20-plenitud.webp", status: "private" },
+      { id: 17, title: "Libre", series: "Donación", meta: "Obra donada • Disponible en láminas", quote: "Soltar las amarras del pasado y desplegar el vuelo hacia un espacio de paz y ligereza.", song: "♪ Vuelo sin ataduras", img: "imagenes/17%20-LIBRE.webp", status: "donation" },
+      { id: 18, title: "Sola no estás", series: "Luces y Sombras", meta: "Trazos y color sobre papel • A4 • 2008 • Colección Privada", quote: "Como pájaro libre, de libre vuelo; así te quiero.", song: "♪ Danza — Marilina Ross & Ivano Fossati", img: "imagenes/18%20-sOLA%20NO%20ESTAS.webp", status: "private" },
+      { id: 19, title: "Nana", series: "Donación", meta: "Obra donada • Disponible en láminas", quote: "Canción de cuna hecha color: ternura, abrigo y melodía suave que acuna el alma.", song: "♪ Nana — WarCry", img: "imagenes/19%20-nana.webp", status: "donation" },
+      { id: 20, title: "Agua y Fuego (Tríptico)", series: "Arte – Música – Vida", meta: "Tríptico • Colección Privada", quote: "La danza primordial entre la fluidez del agua y la pasión transformadora del fuego.", song: "♪ Lago en el cielo — Gustavo Cerati", img: "imagenes/20%20-Agua%20y%20Fuego.webp", status: "private" },
+      { id: 21, title: "Fusión (Tríptico)", series: "Arte – Música – Vida", meta: "Tríptico • Colección Privada", quote: "Dos energías que se encuentran, dialogan y se funden en una nueva unidad armónica.", song: "♪ Nada es normal — Victor & Leo", img: "imagenes/21%20-FUSION.webp", status: "private" },
+      { id: 22, title: "Vida (Tríptico)", series: "Arte – Música – Vida", meta: "Tríptico • Colección Privada", quote: "El pulso constante de la existencia que florece, se expande y celebra el milagro de estar vivos.", song: "♪ Canto a la vida", img: "imagenes/22%20-VIDA.webp", status: "private" }
+    ];
+
+    const cardState = {};
+    ARTWORKS.forEach(art => {
+      cardState[art.id] = { type: 'fineart', sizeIdx: 0 };
+    });
+
+    function formatARS(usd) {
+      return (usd * ARS_RATE).toLocaleString('es-AR');
+    }
+
+    function renderGallery(filter = 'todas') {
+      const grid = document.getElementById('gallery-grid');
+      grid.innerHTML = '';
+
+      let list = ARTWORKS;
+      if (filter === 'Colección Privada') {
+        list = ARTWORKS.filter(a => a.status === 'private');
+      } else if (filter !== 'todas') {
+        list = ARTWORKS.filter(a => a.series === filter);
+      }
+
+      list.forEach(art => {
+        const st = cardState[art.id];
+        const opt = PRINT_OPTIONS[st.type];
+        const sz = opt.sizes[st.sizeIdx];
+
+        let origHtml = '';
+        let badgeHtml = '';
+        if (art.status === 'available') {
+          origHtml = `<div class="orig-price">Óleo Original: USD 220 (Int: USD 370)<br><span style="font-weight:400;color:var(--ink-muted);">Local: ARS $${formatARS(220)}</span></div>`;
+        } else if (art.status === 'private') {
+          badgeHtml = `<span class="art-badge-status">Colección Privada</span>`;
+          origHtml = `<div class="orig-price unavailable">Óleo Original: Colección Privada<span>Disponible en láminas Fine Art y Estándar</span></div>`;
+        } else {
+          badgeHtml = `<span class="art-badge-status">Donación</span>`;
+          origHtml = `<div class="orig-price unavailable">Óleo Original: Donación<span>Disponible en láminas Fine Art y Estándar</span></div>`;
+        }
+
+        const card = document.createElement('article');
+        card.className = 'art-card';
+        card.innerHTML = `
+          <div>
+            <div class="art-img-box" onclick="openModal(${art.id})">
+              <span class="art-num">N.º ${art.id}</span>
+              ${badgeHtml}
+              <img src="${art.img}" alt="${art.title}" loading="lazy" />
+            </div>
+            <div class="art-body">
+              <div>
+                <div class="art-series">${art.series.toUpperCase()}</div>
+                <h4 class="art-title">${art.title}</h4>
+                <div class="art-meta">${art.meta}</div>
+                <p class="art-quote">"${art.quote}"</p>
+                <div class="art-song">${art.song}</div>
+              </div>
+
+              <div>
+                <div class="price-box">
+                  ${origHtml}
+
+                  <div class="print-type-tabs">
+                    <button type="button" class="ptype-btn ${st.type === 'fineart' ? 'active' : ''}" onclick="setCardType(${art.id}, 'fineart')">Fine Art / Giclée<br>(Ed. Limitada)</button>
+                    <button type="button" class="ptype-btn ${st.type === 'standard' ? 'active' : ''}" onclick="setCardType(${art.id}, 'standard')">Decorativa<br>Estándar</button>
+                  </div>
+
+                  <div class="psize-row">
+                    ${opt.sizes.map((s, idx) => `
+                      <button type="button" class="psize-btn ${st.sizeIdx === idx ? 'active' : ''}" onclick="setCardSize(${art.id}, ${idx})">${s.code}</button>
+                    `).join('')}
+                  </div>
+
+                  <div class="selected-print-summary">
+                    <span>${sz.name}: USD ${sz.usd}</span>
+                    <span class="ars-tag">ARS $${formatARS(sz.usd)}</span>
+                  </div>
+                </div>
+
+                <div class="card-actions">
+                  <button type="button" class="btn-sm btn-sm-outline" onclick="openModal(${art.id})">Ver detalle</button>
+                  <a class="btn-sm btn-sm-fill" href="${buildMailto(art)}">${art.status === 'available' ? 'Consultar' : 'Pedir Lámina'}</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function getCurrentFilter() {
+      const activeFilter = document.querySelector('.filter-btn.active');
+      if (!activeFilter) return 'todas';
+      const m = activeFilter.getAttribute('onclick').match(/'([^']+)'/);
+      return m ? m[1] : 'todas';
+    }
+
+    function setCardType(id, type) {
+      cardState[id].type = type;
+      renderGallery(getCurrentFilter());
+    }
+
+    function setCardSize(id, sizeIdx) {
+      cardState[id].sizeIdx = sizeIdx;
+      renderGallery(getCurrentFilter());
+    }
+
+    function buildMailto(art) {
+      const st = cardState[art.id];
+      const opt = PRINT_OPTIONS[st.type];
+      const sz = opt.sizes[st.sizeIdx];
+      const subject = encodeURIComponent(`Consulta Obra N.º ${art.id}: ${art.title}`);
+      const body = encodeURIComponent(
+        `Hola Adriana,\n\nMe interesa consultar por la obra N.º ${art.id} "${art.title}".\n` +
+        `Opción seleccionada: ${opt.label} — ${sz.name} (USD ${sz.usd} / ARS $${formatARS(sz.usd)}).\n` +
+        `Forma de entrega preferida (tubo rígido / enmarcada / con paspartú): \n\nMuchas gracias.`
+      );
+      return `mailto:akozyra.arq@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    function filterGallery(series, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderGallery(series);
+    }
+
+    function selectSectionPrint(type, usd, label, btn) {
+      document.getElementById(`sec-medida-${type}`).textContent = label;
+      document.getElementById(`sec-precio-${type}`).textContent = `USD ${usd} · ARS $${formatARS(usd)}`;
+
+      const parent = btn.parentElement;
+      parent.querySelectorAll('.tier-size-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function openModal(id) {
+      const art = ARTWORKS.find(a => a.id === id);
+      if (!art) return;
+      document.getElementById('modal-img').src = art.img;
+      document.getElementById('modal-series').textContent = `N.º ${art.id} • ${art.series.toUpperCase()}`;
+      document.getElementById('modal-title').textContent = art.title;
+      document.getElementById('modal-meta').textContent = art.meta;
+      document.getElementById('modal-quote').textContent = `"${art.quote}"`;
+      document.getElementById('modal-song').textContent = art.song;
+
+      let statusText = '';
+      if (art.status === 'available') {
+        statusText = `Óleo Original disponible: USD 220 (ARS $${formatARS(220)}) • También disponible en láminas Fine Art / Giclée Firmadas y Decorativas Estándar.`;
+      } else if (art.status === 'private') {
+        statusText = `Colección Privada (original no disponible) • Disponible en láminas Fine Art / Giclée Firmadas (Edición Limitada) y Láminas Decorativas Estándar.`;
+      } else {
+        statusText = `Obra de Donación (original no disponible) • Disponible en láminas Fine Art / Giclée Firmadas (Edición Limitada) y Láminas Decorativas Estándar.`;
+      }
+      document.getElementById('modal-status').textContent = statusText;
+      document.getElementById('modal-mail').href = buildMailto(art);
+      document.getElementById('art-modal').classList.add('open');
+    }
+
+    function closeModal(e) {
+      if (e.target.id === 'art-modal') forceCloseModal();
+    }
+
+    function forceCloseModal() {
+      document.getElementById('art-modal').classList.remove('open');
+    }
+
+    renderGallery('todas');
+  </script>
+</body>
+</html>
