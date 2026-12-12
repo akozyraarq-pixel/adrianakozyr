@@ -867,7 +867,7 @@
       { id: 16, title: "Plenitud", series: "Luces y Sombras", meta: "Óleo sobre lienzo • Colección Privada", quote: "La expansión del espíritu cuando el color se vuelve celebración, gratitud y horizonte abierto.", song: "♪ Miedo a la alegría — Marilina Ross", img: "imagenes/16%20-plenitud.webp", status: "private" },
       { id: 17, title: "Libre", series: "Donación", meta: "Obra donada • Disponible en láminas", quote: "Soltar las amarras del pasado y desplegar el vuelo hacia un espacio de paz y ligereza.", song: "♪ Vuelo sin ataduras", img: "imagenes/17%20-LIBRE.webp", status: "donation" },
       { id: 18, title: "Sola no estás", series: "Luces y Sombras", meta: "Trazos y color sobre papel • A4 • 2008 • Colección Privada", quote: "Como pájaro libre, de libre vuelo; así te quiero.", song: "♪ Danza — Marilina Ross & Ivano Fossati", img: "imagenes/18%20-sOLA%20NO%20ESTAS.webp", status: "private" },
-      { id: 19, title: "Nana", series: "Donación", meta: "Obra donada • Disponible en láminas", quote: "Canción de cuna hecha color: ternura, abrigo y melodía suave que acuna el alma.", song: "♪ Nana — WarCry", img: "imagenes/19%20-nana.webp", status: "donation" },
+      { id: 19, title: "Nana", series: "Donación", meta: "Obra donada • Disponible en láminas", quote: "Canción de cuna hecha color: tenderness, abrigo y melodía suave que acuna el alma.", song: "♪ Nana — WarCry", img: "imagenes/19%20-nana.webp", status: "donation" },
       { id: 20, title: "Agua y Fuego (Tríptico)", series: "Arte – Música – Vida", meta: "Tríptico • Colección Privada", quote: "La danza primordial entre la fluidez del agua y la pasión transformadora del fuego.", song: "♪ Lago en el cielo — Gustavo Cerati", img: "imagenes/20%20-Agua%20y%20Fuego.webp", status: "private" },
       { id: 21, title: "Fusión (Tríptico)", series: "Arte – Música – Vida", meta: "Tríptico • Colección Privada", quote: "Dos energías que se encuentran, dialogan y se funden en una nueva unidad armónica.", song: "♪ Nada es normal — Victor & Leo", img: "imagenes/21%20-FUSION.webp", status: "private" },
       { id: 22, title: "Vida (Tríptico)", series: "Arte – Música – Vida", meta: "Tríptico • Colección Privada", quote: "El pulso constante de la existencia que florece, se expande y celebra el milagro de estar vivos.", song: "♪ Canto a la vida", img: "imagenes/22%20-VIDA.webp", status: "private" }
@@ -904,10 +904,10 @@
           origHtml = `<div class="orig-price">Óleo Original: USD 220 (Int: USD 370)<br><span style="font-weight:400;color:var(--ink-muted);">Local: ARS $${formatARS(220)}</span></div>`;
         } else if (art.status === 'private') {
           badgeHtml = `<span class="art-badge-status">Colección Privada</span>`;
-          origHtml = `<div class="orig-price unavailable">Óleo Original: Colección Privada<span>Disponible en láminas Fine Art y Estándar</span></div>`;
+          origHtml = `<div class="orig-price unavailable">Óleo Original: Colección Privada<span>Disponible en láminas Fine Art / Giclée Firmadas y Decorativas Estándar</span></div>`;
         } else {
           badgeHtml = `<span class="art-badge-status">Donación</span>`;
-          origHtml = `<div class="orig-price unavailable">Óleo Original: Donación<span>Disponible en láminas Fine Art y Estándar</span></div>`;
+          origHtml = `<div class="orig-price unavailable">Óleo Original: Donación<span>Disponible en láminas Fine Art / Giclée Firmadas y Decorativas Estándar</span></div>`;
         }
 
         const card = document.createElement('article');
