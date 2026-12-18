@@ -24,3 +24,11 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-s
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr .55fr;gap:32px}.hero h1{font-size:clamp(2.7rem,6vw,4rem)}.detail-grid{gap:30px}.artframe{height:230px}.detail-art{min-height:300px;padding:15px}}
 @media(max-width:570px){.wrap{padding-inline:19px}.header-inner{min-height:62px;gap:12px}.brand{font-size:.69rem;letter-spacing:.09em}.back{font-size:.75rem}.hero{display:grid;grid-template-columns:1fr;padding-block:35px 34px;gap:28px}.hero .cover{width:58%;max-width:215px;justify-self:start;transform:none;grid-row:2}.hero h1{font-size:3.15rem;margin-bottom:15px}.hero p{font-size:1rem}.hero .author{margin-bottom:19px}.section-head h2{font-size:1.55rem}.section-head{align-items:center}.section-head p{font-size:.7rem}.grid{grid-template-columns:1fr;gap:16px;padding-bottom:35px}.artframe{height:252px}.cardbody{padding:15px 18px}.detail{padding-block:23px 35px}.detail-grid{display:flex;flex-direction:column;align-items:stretch;gap:22px}.detail-art{min-height:0;padding:15px}.detail-art img{max-height:420px}.detail h1{font-size:3.15rem;margin:10px 0 14px}.detail hr{margin:16px 0}.detail h2{font-size:1.65rem}.detail .btn{max-width:none}.detail-links{font-size:.75rem;margin-top:24px}.no-art{min-height:165px}.foot-inner{gap:8px}.detail-copy{order:-1}.detail-art,.no-art{order:1}.detail-links{order:2}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Hoja en blanco: papel sin texto ni ilustración. */
+.hero .publication-note{font-size:.95rem;color:var(--green);font-weight:700;margin:0 0 20px}
+.paper-frame{background:#eeece4;display:flex;align-items:center;justify-content:center}
+.blank-paper{display:block;aspect-ratio:210 / 297;background:#fff;border:1px solid #e1dfd7;box-shadow:0 5px 15px #27382b12;max-width:100%}
+.artframe.paper-frame .blank-paper{height:100%}
+.detail-art.paper-frame .blank-paper{height:min(530px,65vh);width:auto;max-width:100%}
+@media(max-width:570px){.detail-art.paper-frame .blank-paper{height:clamp(240px,78vw,360px)}}
