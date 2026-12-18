@@ -83,6 +83,20 @@
       color: var(--ink-muted);
     }
     nav a:hover { color: var(--accent-ochre); }
+    nav a.music-nav {
+      display: inline-flex;
+      align-items: center;
+      background: var(--accent-ochre);
+      border: 1px solid var(--accent-ochre);
+      color: #fff;
+      padding: 7px 12px;
+      border-radius: 4px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    nav a.music-nav:hover { background: #835723; color: #fff; }
+    nav a.music-nav:focus-visible { outline: 2px solid var(--ink-dark); outline-offset: 3px; }
+    .book-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
     .lang-btn {
       border: 1px solid var(--border-gold);
       background: transparent;
@@ -636,6 +650,7 @@
         <a href="#obras">Obras</a>
         <a href="#laminas">Láminas y Reproducciones</a>
         <a href="#libro">Colores de Bruja</a>
+        <a href="colores-de-bruja/" class="music-nav">Obras y canciones</a>
         <a href="#contacto">Contacto</a>
         <a href="index-en.html" class="lang-btn" title="Switch to English">EN</a>
       </nav>
@@ -783,7 +798,10 @@
           <h2>Colores de Bruja</h2>
           <p>Un libro donde cada pintura dialoga con su canción inspiradora y sus aforismos. Un mapa emocional sobre la resiliencia, la búsqueda interior y la alquimia de transformar el dolor en luz.</p>
           <p>Actualmente en etapa final de edición. Puedes anotarte para recibir aviso de lanzamiento o reservar tu ejemplar dedicado.</p>
-          <a href="mailto:akozyra.arq@gmail.com?subject=Reserva%20/%20Consulta%20Libro%20Colores%20de%20Bruja" class="btn-primary">Reservar / Consultar por Correo</a>
+          <div class="book-actions">
+            <a href="colores-de-bruja/" class="btn-primary">Ver obras y escuchar canciones</a>
+            <a href="mailto:akozyra.arq@gmail.com?subject=Reserva%20/%20Consulta%20Libro%20Colores%20de%20Bruja" class="btn-outline">Reservar / Consultar por Correo</a>
+          </div>
         </div>
       </div>
     </div>

@@ -83,6 +83,20 @@
       color: var(--ink-muted);
     }
     nav a:hover { color: var(--accent-ochre); }
+    nav a.music-nav {
+      display: inline-flex;
+      align-items: center;
+      background: var(--accent-ochre);
+      border: 1px solid var(--accent-ochre);
+      color: #fff;
+      padding: 7px 12px;
+      border-radius: 4px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    nav a.music-nav:hover { background: #835723; color: #fff; }
+    nav a.music-nav:focus-visible { outline: 2px solid var(--ink-dark); outline-offset: 3px; }
+    .book-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
     .lang-btn {
       border: 1px solid var(--border-gold);
       background: transparent;
@@ -636,6 +650,7 @@
         <a href="#works">Works</a>
         <a href="#prints">Prints & Reproductions</a>
         <a href="#book">Colores de Bruja</a>
+        <a href="colores-de-bruja/" class="music-nav">Art &amp; Songs</a>
         <a href="#contact">Contact</a>
         <a href="index.html" class="lang-btn" title="Cambiar a Español">ES</a>
       </nav>
@@ -783,7 +798,10 @@
           <h2>Colores de Bruja</h2>
           <p>A book where each painting dialogues with its inspiring song and aphorisms. An emotional map of resilience, inner search, and the alchemy of transforming pain into light.</p>
           <p>Currently in the final stages of editing. You can sign up to receive release notifications or reserve your signed copy.</p>
-          <a href="mailto:akozyra.arq@gmail.com?subject=Reservation%20/%20Inquiry%20Book%20Colores%20de%20Bruja" class="btn-primary">Reserve / Inquire by Email</a>
+          <div class="book-actions">
+            <a href="colores-de-bruja/" class="btn-primary">Explore the art &amp; listen to the songs</a>
+            <a href="mailto:akozyra.arq@gmail.com?subject=Reservation%20/%20Inquiry%20Book%20Colores%20de%20Bruja" class="btn-outline">Reserve / Inquire by Email</a>
+          </div>
         </div>
       </div>
     </div>
